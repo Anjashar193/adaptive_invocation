@@ -1,0 +1,18 @@
+Dataset: oasst2; 240 messages, 29545 key presses per mode; llama.cpp server http://127.0.0.1:8080
+Frozen policy: mid-word from 3 letters; sentence from 11 words
+  always: done in 2137 s
+  always_reuse: done in 1140 s
+  policy_no_reuse: done in 1871 s
+  policy: done in 1086 s
+
+Shares of key presses, % [95 % interval over messages]
+mode                     model calls    reused    suggestion shown     correct shown  ms per key  ms per call
+always               100.0 [100-100]       0.0               100.0         6.6 [6-7]        72.2         72.2
+always_reuse            64.3 [63-65]      35.7               100.0      18.2 [17-19]        38.5         59.9
+policy_no_reuse         62.3 [62-63]       0.0                62.3         4.9 [5-5]        63.2        101.5
+policy                  41.7 [41-42]      27.0                68.6      13.8 [13-15]        36.7         88.1
+
+correct shown = a suggestion is on screen and equals the next characters of the message.
+Each mode samples its own suggestions, so small differences in 'correct shown' are noise.
+With reuse, a matching suggestion stays on screen while it is typed out, which raises 'correct shown'.
+Saved results/replay_demo_oasst2.csv
