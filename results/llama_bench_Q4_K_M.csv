@@ -1,0 +1,924 @@
+label,mode,message_id,cut_index,granularity,prefix_words,latency_ms,first_token_ms,tokens,cache_n,hf_latency_top1_ms,suggestion,hf_prediction,reference
+Q4_K_M,no_cache,20,0,partial_word,2,28.39,21.15,2,,658.470869064331,be,ld,d
+Q4_K_M,no_cache,20,1,partial_word,3,24.15,17.53,2,,111.60612106323242,olar,rs.,ake
+Q4_K_M,no_cache,20,2,partial_word,5,30.22,23.48,2,,78.7656307220459,oblin,ulf,ood
+Q4_K_M,no_cache,20,3,partial_word,7,35.63,28.72,2,,83.97412300109863,for,yi,or
+Q4_K_M,no_cache,20,4,partial_word,8,103.27,90.63,3,,120.50485610961914,ursday's,reesomes?,e
+Q4_K_M,no_cache,20,0,next_word,1,23.71,11.95,3,,70.53112983703613,ellite,Question,would
+Q4_K_M,no_cache,20,1,next_word,2,20.43,13.96,2,,77.95262336730957,happen,happen,make
+Q4_K_M,no_cache,20,2,next_word,4,32.07,19.32,3,,148.25010299682617,person's,non-regular,good
+Q4_K_M,no_cache,20,3,next_word,6,36.36,28.42,2,,80.32584190368652,for,for,for
+Q4_K_M,no_cache,20,4,next_word,7,38.86,30.83,2,,79.46491241455078,a,the,the
+Q4_K_M,no_cache,20,0,phrase,1,37.68,12.23,5,,174.22938346862793,stial energy sources are most,Search Engine Algorithm Is Used,would make a good title
+Q4_K_M,no_cache,20,1,phrase,2,39.32,14.93,5,,175.95696449279785,be the value of the,be the maximum number of,make a good title for
+Q4_K_M,no_cache,20,2,phrase,4,43.87,19.52,5,,352.59103775024414,significant difference in the world,non-Hermitian Hamiltonian have a non,good title for the book?
+Q4_K_M,no_cache,20,3,phrase,6,98.35,66.68,6,,181.57100677490234,"for the book ""When You","for a book titled """,for the book?
+Q4_K_M,no_cache,20,4,phrase,7,58.97,27.81,6,,179.40568923950195,this blog post? How do,an article on the impact,the book?
+Q4_K_M,no_cache,20,0,sentence,1,349.13,12.54,54,,71.71893119812012,"utenant of the ship, the *Vesper*, an uncharted vessel, the *Vesper* was the flagship of the *Commander* of the *Sovereigns* of the *Mistborn* in the story of *The Mistborn Chronicles*.",Answer?,would make a good title for the book?
+Q4_K_M,no_cache,20,1,sentence,2,160.26,15.33,22,,1337.3029232025146,"be the result if we take the cube root of a number, and how does this affect the number line?","be the result of a recursive function in JavaScript that, when run, would add 10 to the current value of the variable, and what is the correct way to implement this function?",make a good title for the book?
+Q4_K_M,no_cache,20,2,sentence,4,77.91,24.36,9,,179.31699752807617,difference in the current economic situation in Singapore?,person lose their memory?,good title for the book?
+Q4_K_M,no_cache,20,3,sentence,6,230.13,27.7,26,,1340.2099609375,"for a blogpost about the rise of AI in education, and what are some key points to include in the title and content?","for an article about the role of the judiciary in democratic governance, and what are some examples of how the judiciary can promote public interest and social welfare in the context of the UK's democracy?",for the book?
+Q4_K_M,no_cache,20,4,sentence,7,177.28,31.38,19,,997.6661205291748,a film based on a story about a young girl who is trying to learn how to speak?,a story about an AI that is sentient and has a human务必 to create a title that resonates with the themes of technology and morality?,the book?
+Q4_K_M,no_cache,21,0,partial_word,3,34.21,23.44,2,,83.25886726379395,atic,atic,e
+Q4_K_M,no_cache,21,1,partial_word,6,62.12,34.06,4,,113.20686340332031,phemerals,ponymous,vents
+Q4_K_M,no_cache,21,2,partial_word,9,52.09,40.77,2,,129.5328140258789,ides,uesday,he
+Q4_K_M,no_cache,21,3,partial_word,12,46.99,34.9,2,,89.7972583770752,can,can,re
+Q4_K_M,no_cache,21,4,partial_word,15,57.99,41.62,2,,136.24978065490723,engu,anzania,he
+Q4_K_M,no_cache,21,0,next_word,2,31.57,21.27,2,,73.09699058532715,the,the,some
+Q4_K_M,no_cache,21,1,next_word,5,43.44,32.89,2,,75.20675659179688,key,key,events
+Q4_K_M,no_cache,21,2,next_word,8,46.19,36.02,2,,81.26187324523926,the,the,the
+Q4_K_M,no_cache,21,3,next_word,11,43.82,34.08,2,,84.49006080627441,could,have,were
+Q4_K_M,no_cache,21,4,next_word,14,41.53,32.7,2,,88.22083473205566,the,the,the
+Q4_K_M,no_cache,21,0,phrase,2,46.61,18.14,5,,242.97809600830078,the requirements for a legal,the common causes of knee,some of the events from
+Q4_K_M,no_cache,21,1,phrase,5,55.32,26.43,5,,193.1769847869873,key features of the A,key challenges that the United,events from around the world
+Q4_K_M,no_cache,21,2,phrase,8,65.75,34.0,5,,198.1959342956543,the world that are recognized,the world that have contributed,the world which were inspired
+Q4_K_M,no_cache,21,3,phrase,11,64.57,29.92,5,,223.6177921295166,people can consider the most,have led to the development,were inspired by the American
+Q4_K_M,no_cache,21,4,phrase,14,64.01,31.69,5,,198.5468864440918,the symbolism and imagery in,and influenced by the history,the American Revolution?
+Q4_K_M,no_cache,21,0,sentence,2,407.96,19.25,56,,1631.8483352661133,"the constraints on the real numbers a, b, c, d, e, f, g, h, i, j, k, l, m, n, p, q, r, s, t, u, v, w, x, y, z?","the formulas for the probability that the number of successes is at least $ k $ in a binomial distribution with parameters $ n $ and $ p $, and how to determine the probability of each outcome in a binomial distribution?",some of the events from around the world which were inspired by the American Revolution?
+Q4_K_M,no_cache,21,1,sentence,5,112.19,25.71,13,,413.07997703552246,"challenges of the modern world, and how can they be overcome?",major challenges in preserving cultural heritage in the modern world?,events from around the world which were inspired by the American Revolution?
+Q4_K_M,no_cache,21,2,sentence,8,220.12,35.69,26,,751.5101432800293,the world in the 2014–2015 season that could be considered as the best in the world?,"the world that I can join in the next 6 months, and what are the requirements to attend?",the world which were inspired by the American Revolution?
+Q4_K_M,no_cache,21,3,sentence,11,275.01,34.55,29,,323.3509063720703,"have impacted the economy and society in a significant way, and how do these events relate to the structure of the economy and society in the region?",have been significant in shaping the global community?,were inspired by the American Revolution?
+Q4_K_M,no_cache,21,4,sentence,14,119.28,36.78,11,,466.48311614990234,the idea of the first meeting between humans and aliens?,"the original narrative in the book ""A Thousand and One Nights""?",the American Revolution?
+Q4_K_M,no_cache,22,0,partial_word,4,35.57,25.25,2,,93.48511695861816,positive,way,ny
+Q4_K_M,no_cache,22,1,partial_word,7,43.93,34.32,2,,81.05182647705078,"ides,",rolley,hat
+Q4_K_M,no_cache,22,2,partial_word,9,43.03,29.81,2,,83.6949348449707,solution,solution?,t
+Q4_K_M,no_cache,22,3,partial_word,11,38.11,29.25,2,,82.71002769470215,in,"yet,",d
+Q4_K_M,no_cache,22,0,next_word,1,27.71,13.61,3,,75.60324668884277,iconductor,Address:,is
+Q4_K_M,no_cache,22,1,next_word,3,19.24,19.23,1,,74.46885108947754,",",no,any
+Q4_K_M,no_cache,22,2,next_word,6,38.71,29.08,2,,78.70125770568848,that,in,that
+Q4_K_M,no_cache,22,3,next_word,8,41.9,31.43,2,,82.02290534973145,not,not,not
+Q4_K_M,no_cache,22,4,next_word,10,42.46,31.58,2,,271.9910144805908,resolved,resolved,solved
+Q4_K_M,no_cache,22,0,phrase,1,109.97,14.99,13,,328.7012577056885,"ellite, 25 February 2024
+
+Our","Review: ""The Mind's Eye"" is",is there any other paradox
+Q4_K_M,no_cache,22,1,phrase,3,52.52,22.23,5,,194.7011947631836,not an analogous to the,any study that has been,any other paradox that have
+Q4_K_M,no_cache,22,2,phrase,6,55.44,27.52,5,,196.00582122802734,or hidden premise that could,that might be avoided by,that have not been solved
+Q4_K_M,no_cache,22,3,phrase,8,62.22,32.96,5,,198.11511039733887,been discovered in this area,been found to be true,not been solved yet?
+Q4_K_M,no_cache,22,4,phrase,10,70.09,31.02,6,,240.77677726745605,"solved yet?
+
+I know that","considered yet?
+I think that",solved yet?
+Q4_K_M,no_cache,22,0,sentence,1,441.25,16.96,54,,673.9037036895752,"ellite
+
+The International Light and Science Institute (ILSI) is an international organization dedicated to advancing the scientific and technological advances of light and related sciences, including the study of light, illumination, and the applications of light in fields such as medicine, engineering, and industry.","Answer
+
+The best way to answer the question is to go through the logic step by step.",is there any other paradox that have not been solved yet?
+Q4_K_M,no_cache,22,1,sentence,3,240.66,21.52,29,,924.8208999633789,any possibility in which the total number of possible values of the variables for each row in a $4 \times 100$ matrix?,"a way to use a standard algorithm to compute the values of the derivatives at a given point, and how it can be optimized?",any other paradox that have not been solved yet?
+Q4_K_M,no_cache,22,2,sentence,6,123.18,29.03,16,,750.464916229248,or conflict that could be resolved by replacing the water source with an artificial source?,"which is not explained by the formalism, and how can it be explained in a more general way?",that have not been solved yet?
+Q4_K_M,no_cache,22,3,sentence,8,46.92,34.34,3,,329.8051357269287,been solved?,"been found, or perhaps a simpler one?",not been solved yet?
+Q4_K_M,no_cache,22,4,sentence,10,40.3,27.01,3,,217.93413162231445,solved yet?,"previously considered, and why?",solved yet?
+Q4_K_M,no_cache,23,0,partial_word,3,34.56,21.42,3,,82.26919174194336,uged,untlet,ve
+Q4_K_M,no_cache,23,1,partial_word,8,65.39,43.05,2,,85.06393432617188,long,few,nd
+Q4_K_M,no_cache,23,2,partial_word,10,51.04,41.65,2,,205.99603652954102,not,not🌩️,n't
+Q4_K_M,no_cache,23,3,partial_word,12,37.23,29.55,2,,96.57597541809082,answer.,answer.,y
+Q4_K_M,no_cache,23,0,next_word,2,26.53,18.45,2,,119.89831924438477,'re,can’t,gave
+Q4_K_M,no_cache,23,1,next_word,4,33.66,25.05,2,,77.4071216583252,an,the,a
+Q4_K_M,no_cache,23,2,next_word,7,27.63,27.62,1,,86.07125282287598,",",but,and
+Q4_K_M,no_cache,23,3,next_word,9,43.31,28.55,3,,78.51290702819824,didn't.,did,don't
+Q4_K_M,no_cache,23,4,next_word,11,34.35,27.61,2,,169.5868968963623,help.,more.,any
+Q4_K_M,no_cache,23,0,phrase,2,51.93,20.62,5,,266.77393913269043,are not allowed to make,"’re not.	dt
+
+To clarify",gave me a clear answer
+Q4_K_M,no_cache,23,1,phrase,4,65.43,25.66,6,,370.70584297180176,the correct answer. I see,a step-by-step process. I need,a clear answer and I
+Q4_K_M,no_cache,23,2,phrase,7,54.56,30.11,5,,197.83306121826172,", but I think I",and I should follow up,and I don't need any
+Q4_K_M,no_cache,23,3,phrase,9,61.53,25.44,7,,198.00400733947754,can't get it. What is,need to verify if it,don't need any additional information.
+Q4_K_M,no_cache,23,4,phrase,11,59.23,26.97,6,,239.75396156311035,to clarify. But the question,to ask anything else. So,any additional information.
+Q4_K_M,no_cache,23,0,sentence,2,47.61,16.44,6,,144.47522163391113,can't make a pizza.,'re getting confused.,gave me a clear answer and I don't need any additional information.
+Q4_K_M,no_cache,23,1,sentence,4,99.4,23.55,13,,146.99888229370117,"a lot of information, and I need to find the answer.",a math problem.,a clear answer and I don't need any additional information.
+Q4_K_M,no_cache,23,2,sentence,7,30.89,30.88,1,,47.79195785522461,.,.,and I don't need any additional information.
+Q4_K_M,no_cache,23,3,sentence,9,62.32,28.31,6,,257.3528289794922,only got it right once.,need to find a better one.,don't need any additional information.
+Q4_K_M,no_cache,23,4,sentence,11,38.75,30.36,2,,186.7504119873047,to.,to ask anything else.,any additional information.
+Q4_K_M,no_cache,24,0,partial_word,5,32.89,25.3,2,,80.14392852783203,f,d,h
+Q4_K_M,no_cache,24,1,partial_word,10,34.74,26.9,2,,86.37523651123047,orny,orny,is
+Q4_K_M,no_cache,24,2,partial_word,17,132.14,125.18,2,,113.75308036804199,atively,atively,eeds
+Q4_K_M,no_cache,24,3,partial_word,24,33.01,25.6,2,,118.71695518493652,net,net?,l
+Q4_K_M,no_cache,24,0,next_word,4,31.7,24.31,2,,77.66604423522949,my,the,ssh
+Q4_K_M,no_cache,24,1,next_word,9,32.62,25.72,2,,78.0479907989502,all,this,this
+Q4_K_M,no_cache,24,2,next_word,16,39.34,30.03,2,,82.73911476135254,is,is,needs
+Q4_K_M,no_cache,24,3,next_word,23,36.51,28.6,2,,85.70599555969238,help,provide,tell
+Q4_K_M,no_cache,24,4,next_word,28,149.13,141.64,2,,96.2982177734375,it?,the,it
+Q4_K_M,no_cache,24,0,phrase,4,50.61,24.3,5,,525.7439613342285,I can work it out,the 2008–2016 federal reserve fund,ssh is the solution for
+Q4_K_M,no_cache,24,1,phrase,9,60.69,25.49,7,,234.29393768310547,that. If you don't have,"everything, but I do think","this problem, as some of"
+Q4_K_M,no_cache,24,2,phrase,16,58.21,27.64,6,,212.1868133544922,is already in use. Please,is a bit more complex,needs a UI. But can
+Q4_K_M,no_cache,24,3,phrase,23,48.3,24.3,5,,225.49176216125488,help me with this problem,use the same approach as,tell me how to use
+Q4_K_M,no_cache,24,4,phrase,28,62.02,24.28,7,,259.6278190612793,the tool? I'm a bit,"this ssh?
+
+Yes, I can",it in this specific case?
+Q4_K_M,no_cache,24,0,sentence,4,46.56,25.46,4,,621.8621730804443,'s a problem.,"'s possible, but I can't seem to find a way to determine that.","ssh is the solution for this problem, as some of this software needs a UI."
+Q4_K_M,no_cache,24,1,sentence,9,106.86,26.89,12,,113.5399341583252,"that, but I don't know what the solution is.",this problem.,"this problem, as some of this software needs a UI."
+Q4_K_M,no_cache,24,2,sentence,16,59.27,33.37,4,,291.37206077575684,might be used.,might have been used by someone else.,needs a UI.
+Q4_K_M,no_cache,24,3,sentence,23,70.2,29.8,6,,117.97881126403809,help me with this problem?,help me?,tell me how to use it in this specific case?
+Q4_K_M,no_cache,24,4,sentence,28,41.85,30.94,2,,154.42800521850586,it?,the ssh command?,it in this specific case?
+Q4_K_M,no_cache,25,0,partial_word,2,28.55,19.38,2,,83.0070972442627,"ents,","osh,",ood..
+Q4_K_M,no_cache,25,1,partial_word,4,39.52,29.74,2,,42.55795478820801,utions,",",n
+Q4_K_M,no_cache,25,2,partial_word,6,44.9,35.42,2,,84.8088264465332,me,me,e
+Q4_K_M,no_cache,25,3,partial_word,9,41.09,31.02,2,,82.01432228088379,a,se,e
+Q4_K_M,no_cache,25,0,next_word,1,17.08,17.06,1,,73.7450122833252,.functional,Publication:,good..
+Q4_K_M,no_cache,25,1,next_word,3,30.77,22.97,2,,77.14295387268066,I,I,can
+Q4_K_M,no_cache,25,2,next_word,5,42.4,33.43,2,,81.85815811157227,explain,explain,give
+Q4_K_M,no_cache,25,3,next_word,7,39.64,29.75,2,,82.72790908813477,the,some,in
+Q4_K_M,no_cache,25,4,next_word,8,42.9,32.21,2,,85.88981628417969,your,the,more
+Q4_K_M,no_cache,25,0,phrase,1,54.03,16.12,6,,258.6190700531006,">
+Okay, so I need","Question
+Okay, so I need",good.. But can you give
+Q4_K_M,no_cache,25,1,phrase,3,57.0,23.35,5,,230.5622100830078,how to get from point,I need to solve for,can you give me in
+Q4_K_M,no_cache,25,2,phrase,5,55.08,26.22,5,,197.5882053375244,also think of some other,please explain why the answer,give me in more contexts?
+Q4_K_M,no_cache,25,3,phrase,7,61.35,31.71,5,,198.5158920288086,a list of companies that,a way to use the,in more contexts?
+Q4_K_M,no_cache,25,4,phrase,8,122.39,80.62,5,,197.74389266967773,English some examples of what,my own words a clear,more contexts?
+Q4_K_M,no_cache,25,0,sentence,1,221.71,17.1,25,,2061.6419315338135,".functional
+
+I'm sorry, but I need to take a moment to explain why I am not a student in the college.","지일, 가족, 친구, 모두가 오래된 건들면 라이트 레스토랑은 빠르게 창업한 빠르게 문화트리트가 형성되는 건들면 좋습니다.",good..
+Q4_K_M,no_cache,25,1,sentence,3,155.51,28.21,15,,322.88169860839844,here is the problem: The difference between two integers is 40.,I need to get the same thing done.,can you give me in more contexts?
+Q4_K_M,no_cache,25,2,sentence,5,45.11,35.11,2,,1195.037841796875,please...,tell me how to do the problem of finding the sum of the series 1 + 3/2 + 5/4 + 7/8 + ...,give me in more contexts?
+Q4_K_M,no_cache,25,3,sentence,7,137.14,40.81,10,,920.4568862915039,some ideas for 3D modeling in Unity?,"an example of a paragraph where the author is trying to convey that emotion, and the author's voice is warm and caring?",in more contexts?
+Q4_K_M,no_cache,25,4,sentence,8,195.78,35.79,19,,748.4071254730225,"a couple of sentences, what are the main differences between the different countries' approaches to policy?","Arsenic, the chemical formula of the element that has the property of being able to be ionized?",more contexts?
+Q4_K_M,no_cache,26,0,partial_word,2,51.6,31.98,3,,83.81986618041992,orni,ờ,ve
+Q4_K_M,no_cache,26,1,partial_word,4,53.84,33.44,3,,115.1421070098877,ursday's,ursday's,e
+Q4_K_M,no_cache,26,2,partial_word,6,55.66,35.24,3,,89.22004699707031,The,ear,er
+Q4_K_M,no_cache,26,3,partial_word,8,43.33,33.09,2,,81.82311058044434,"yi,",yi,ormat
+Q4_K_M,no_cache,26,4,partial_word,10,43.71,34.49,2,,84.9161148071289,on,ice,e
+Q4_K_M,no_cache,26,0,next_word,1,30.47,19.44,2,,79.39720153808594,"well,",I,give
+Q4_K_M,no_cache,26,1,next_word,3,43.79,29.17,2,,81.74014091491699,some,a,the
+Q4_K_M,no_cache,26,2,next_word,5,41.15,31.79,2,,99.49398040771484,as,sentences,answer
+Q4_K_M,no_cache,26,3,next_word,7,38.11,29.19,2,,91.66193008422852,in,also,format
+Q4_K_M,no_cache,26,4,next_word,9,37.76,29.53,2,,81.22897148132324,answer,answer,code
+Q4_K_M,no_cache,26,0,phrase,1,199.57,33.42,23,0,232.0539951324463,老师，我有点不开心，现在我感到很迷茫，我很难受，我感觉我不太好,maybe not. Let me try,give me the same answer
+Q4_K_M,no_cache,26,1,phrase,3,191.05,20.03,25,0,193.50290298461914,a list of 100000000000000000000,a few examples of how,the same answer but format
+Q4_K_M,no_cache,26,2,phrase,5,220.95,24.79,25,,260.64181327819824,"as 1965-01-18, 00:00:00 UTC, then","data, but in different format",answer but format the code
+Q4_K_M,no_cache,26,3,phrase,7,96.69,52.65,6,,196.1369514465332,"written in another way?
+
+I",with the same number of,format the code properly?
+Q4_K_M,no_cache,26,4,phrase,9,79.24,32.16,6,,265.2318477630615,answer as a list. also,"output as markdown
+
+Okay, the",code properly?
+Q4_K_M,no_cache,26,0,sentence,1,498.17,21.85,60,0,702.1303176879883,2020-08-27 10:15:00 2020-08-27 14:15:00 2020-08-27 10:15:00,"okay, so the user is asking for a 3D model of a human head.",give me the same answer but format the code properly?
+Q4_K_M,no_cache,26,1,sentence,3,99.32,21.14,11,,1267.4391269683838,the name of the company that invented the first computer.,"some examples of sentences that can be used to describe the environment in a place
+Okay, the user is asking for examples of sentences that describe the environment in a place.",the same answer but format the code properly?
+Q4_K_M,no_cache,26,2,sentence,5,162.69,32.18,19,,646.7130184173584,"line as ""oh yeah yeah yeah yeah yeah yeah yeah"" to create something like a melody.",as the user input but with the same input size as the input in the current session.,answer but format the code properly?
+Q4_K_M,no_cache,26,3,sentence,7,55.56,28.39,4,,190.54007530212402,with different words.,the story is different.,format the code properly?
+Q4_K_M,no_cache,26,4,sentence,9,182.88,34.0,16,,683.2032203674316,text as a 3-4 line paragraph to explain the problem and solution.,"response as a list
+Okay, the user wants the same answer but formatted as a list.",code properly?
+Q4_K_M,no_cache,27,0,partial_word,2,29.84,29.83,1,,84.38491821289062,",",can,d
+Q4_K_M,no_cache,27,1,partial_word,4,62.53,33.02,4,,153.6569595336914,reshadowing,reshadowing,od
+Q4_K_M,no_cache,27,2,partial_word,7,43.1,33.18,2,,82.30400085449219,ede,ove?,heck
+Q4_K_M,no_cache,27,3,partial_word,10,30.47,30.46,1,,44.342041015625,?,?,ch
+Q4_K_M,no_cache,27,4,partial_word,12,43.69,34.22,2,,79.69117164611816,uesday,"uesday,",hese
+Q4_K_M,no_cache,27,0,next_word,1,24.07,15.72,2,,82.19408988952637,"izzas,",Question?,good
+Q4_K_M,no_cache,27,1,next_word,3,35.24,22.94,2,,79.67495918273926,and,business,food
+Q4_K_M,no_cache,27,2,next_word,6,40.16,30.08,2,,78.19294929504395,try,visit?,check
+Q4_K_M,no_cache,27,3,next_word,9,40.01,30.2,2,,86.42196655273438,the,the,each
+Q4_K_M,no_cache,27,4,next_word,11,37.8,29.17,2,,84.03611183166504,the,these,these
+Q4_K_M,no_cache,27,0,phrase,1,61.66,15.51,7,,209.90896224975586,essoa que puder participar do,roducing is a special type,good local food I should
+Q4_K_M,no_cache,27,1,phrase,3,73.23,19.11,8,,239.09902572631836,"news? Yes, but it's a","weather forecast service, such as",food I should check out
+Q4_K_M,no_cache,27,2,phrase,6,65.77,26.33,6,,245.12791633605957,try to eat? How about,try? What are some options,check out at each of
+Q4_K_M,no_cache,27,3,phrase,9,67.36,28.17,6,,285.3419780731201,this time of year? At,"the park?
+
+I'm at the",each of these cities?
+Q4_K_M,no_cache,27,4,phrase,11,67.89,29.45,6,,220.2742099761963,the following locations? Select all,the following locations? The locations,these cities?
+Q4_K_M,no_cache,27,0,sentence,1,131.57,17.04,14,,2150.308132171631,brate is the 3D digital art and virtual reality development platform.,"lying
+1723 years.Camera
+1813 years.Camera
+2011 years.Cameras
+2213 years.Cameras
+2411 years.Cameras
+2611 years.Camers
+2813 years.Cam",good local food I should check out at each of these cities?
+Q4_K_M,no_cache,27,1,sentence,3,160.1,22.19,17,,271.99792861938477,"business in the area, with a welcoming atmosphere, and no overpriced restaurants.",library system in the United States?,food I should check out at each of these cities?
+Q4_K_M,no_cache,27,2,sentence,6,35.72,27.79,2,,113.14582824707031,try?,try next?,check out at each of these cities?
+Q4_K_M,no_cache,27,3,sentence,9,40.95,26.98,3,,120.01991271972656,the park?,the park?,each of these cities?
+Q4_K_M,no_cache,27,4,sentence,11,125.28,28.88,15,,220.5040454864502,the following points to see if I can actually get to the next location?,the 4 locations listed?,these cities?
+Q4_K_M,no_cache,28,0,partial_word,3,26.17,18.07,2,,84.0609073638916,inkle,inkle,ite
+Q4_K_M,no_cache,28,1,partial_word,9,37.78,29.78,2,,78.34887504577637,ch,e,rk
+Q4_K_M,no_cache,28,2,partial_word,12,29.36,29.34,1,,82.10015296936035,...,has,le
+Q4_K_M,no_cache,28,3,partial_word,14,37.95,30.48,2,,81.57014846801758,in,in,e
+Q4_K_M,no_cache,28,0,next_word,2,23.65,16.07,2,,81.6810131072998,explain,provide,write
+Q4_K_M,no_cache,28,1,next_word,4,30.86,22.38,2,,84.20395851135254,a,a,a
+Q4_K_M,no_cache,28,2,next_word,8,38.95,29.82,2,,82.54098892211914,network,network,network
+Q4_K_M,no_cache,28,3,next_word,11,30.14,30.12,1,,43.311119079589844,",",",",while
+Q4_K_M,no_cache,28,4,next_word,13,42.98,33.6,2,,77.33511924743652,only,a,the
+Q4_K_M,no_cache,28,0,phrase,2,51.05,18.05,5,,190.1230812072754,explain how to use the,provide a comprehensive description of,write me a complete LSTM
+Q4_K_M,no_cache,28,1,phrase,4,55.72,23.36,5,,204.57100868225098,a code that shows the,a story about a child,a complete LSTM neural network
+Q4_K_M,no_cache,28,2,phrase,8,64.76,33.12,5,,263.94104957580566,network to predict the trend,network for the task of,network from scratch while using
+Q4_K_M,no_cache,28,3,phrase,11,61.98,29.83,5,,207.5519561767578,", including the code and",? What are the key,while using the PyTorch module?
+Q4_K_M,no_cache,28,4,phrase,13,108.26,28.56,8,,209.40065383911133,Python and PyTorch? I need,only the code from the,the PyTorch module?
+Q4_K_M,no_cache,28,0,sentence,2,311.94,24.5,17,,1495.8529472351074,explain how to use the `--help` option in GnuPG-1.,"provide the formula for the volume of a sphere, the formula for the surface area of a sphere, the formula for the volume of a cube, and the formula for the surface area of a cube?",write me a complete LSTM neural network from scratch while using the PyTorch module?
+Q4_K_M,no_cache,28,1,sentence,4,541.67,24.18,36,,999.4931221008301,"a well-structured paragraph that describes the process of designing a sustainable infrastructure project, and include relevant details such as the design process, materials used, and the benefits of sustainable materials?",a sample code for a game where the user can select a tile or button with a certain color and then click the tile to move it?,a complete LSTM neural network from scratch while using the PyTorch module?
+Q4_K_M,no_cache,28,2,sentence,8,87.99,48.11,6,,1213.4881019592285,network model with some implementation?,"network model with the necessary components (input, output, hidden layers, etc.) that can be used for the problem described, and explain the purpose of each component?",network from scratch while using the PyTorch module?
+Q4_K_M,no_cache,28,3,sentence,11,264.7,39.48,30,,431.19311332702637,", including all the relevant parameters and structures, with a final testing phase on the dataset that has been previously trained on the dataset with the same names?",", including the model definition, layers, and activation functions?",while using the PyTorch module?
+Q4_K_M,no_cache,28,4,sentence,13,100.17,29.87,11,,820.9969997406006,"the Python library ""pandas"" for data loading?","TensorFlow 2.x and PyTorch, and explain what the key components and structure of the model would be?",the PyTorch module?
+Q4_K_M,no_cache,29,0,partial_word,9,35.13,28.18,2,,87.04400062561035,unge,unge,aph
+Q4_K_M,no_cache,29,1,partial_word,15,37.57,29.93,2,,233.88314247131348,be,=2x^2,ou
+Q4_K_M,no_cache,29,2,partial_word,20,34.21,26.44,2,,89.08987045288086,uction,iddle,unction
+Q4_K_M,no_cache,29,0,next_word,4,31.98,24.38,2,,75.45709609985352,a,a,a
+Q4_K_M,no_cache,29,1,next_word,8,36.04,27.8,2,,49.60894584655762,wave,",",graph
+Q4_K_M,no_cache,29,2,next_word,14,40.24,31.22,2,,82.23319053649902,you,you,you
+Q4_K_M,no_cache,29,3,next_word,19,36.39,27.91,2,,85.8912467956543,formula,formula,function
+Q4_K_M,no_cache,29,4,next_word,23,36.81,28.31,2,,83.40883255004883,the,a,a
+Q4_K_M,no_cache,29,0,phrase,4,57.69,24.61,5,,187.01720237731934,a function that takes in,a system of equations with,a cool and wavy graph
+Q4_K_M,no_cache,29,1,phrase,8,79.01,29.98,6,,219.45905685424805,effect on my model's mesh,line that flows along a,graph in desmos graphing calculator.
+Q4_K_M,no_cache,29,2,phrase,14,78.44,37.43,5,,205.60812950134277,I do this with code,I do that in a,you please provide me a
+Q4_K_M,no_cache,29,3,phrase,19,69.99,34.04,5,,242.6760196685791,code block that I can,formula that will generate a,function that will have a
+Q4_K_M,no_cache,29,4,phrase,23,82.61,31.32,7,,353.60002517700195,"a wave-like pattern, such as","the wavy, cool look? Also",a cool and wavy graph?
+Q4_K_M,no_cache,29,0,sentence,4,141.21,22.84,18,,848.7119674682617,a function that allows me to generate a sample of data points based on the given input.,"a system where each cell in a 3D array has a different value, and the system is symmetric.",a cool and wavy graph in desmos graphing calculator.
+Q4_K_M,no_cache,29,1,sentence,8,88.17,27.05,10,,329.99610900878906,wave pattern with light and dark colors using LaTeX.,design that I can use for my website.,graph in desmos graphing calculator.
+Q4_K_M,no_cache,29,2,sentence,14,45.15,30.38,3,,237.19286918640137,you help?,you help me with that?,you please provide me a function that will have a cool and wavy graph?
+Q4_K_M,no_cache,29,3,sentence,19,48.62,26.48,4,,257.7228546142578,formula for that?,step-by-step guide for that?,function that will have a cool and wavy graph?
+Q4_K_M,no_cache,29,4,sentence,23,47.63,28.01,3,,461.6692066192627,this behavior?,the same effect as the wave graph I want to create?,a cool and wavy graph?
+Q4_K_M,no_cache,30,0,partial_word,4,31.44,23.43,2,,124.66573715209961,"oh,","ohoo,",rld
+Q4_K_M,no_cache,30,1,partial_word,7,45.67,31.63,3,,121.24490737915039,anched,"anched,",ue
+Q4_K_M,no_cache,30,2,partial_word,11,35.59,27.73,2,,48.48504066467285,and,",",.
+Q4_K_M,no_cache,30,3,partial_word,15,38.67,31.14,2,,229.97117042541504,is,Would,s
+Q4_K_M,no_cache,30,0,next_word,3,25.11,16.58,2,,75.14691352844238,"line,",numbers,world
+Q4_K_M,no_cache,30,1,next_word,6,37.01,28.22,2,,120.61309814453125,not,8.,blue
+Q4_K_M,no_cache,30,2,next_word,10,40.33,30.34,2,,79.07319068908691,too,ripe.,sick.
+Q4_K_M,no_cache,30,3,next_word,14,42.06,33.48,2,,80.16729354858398,that,that,this
+Q4_K_M,no_cache,30,4,next_word,17,44.24,35.81,2,,84.08880233764648,in,in,in
+Q4_K_M,no_cache,30,0,phrase,3,61.31,19.8,6,,233.41870307922363,"plane, the function $ f","numbers, the inequality $ x",world bananas are blue if
+Q4_K_M,no_cache,30,1,phrase,6,58.92,28.42,5,,240.9839630126953,in the state of the,usually available in different sizes,blue if they get sick.
+Q4_K_M,no_cache,30,2,phrase,10,77.35,30.58,7,,297.40381240844727,"harvested. So, if the number","harvested from which plant?
+A",sick. Do you suppose this
+Q4_K_M,no_cache,30,3,phrase,14,58.64,29.25,5,,206.7091464996338,that the color can be,that the same applies to,this also happens in other
+Q4_K_M,no_cache,30,4,phrase,17,69.67,30.31,6,,211.70997619628906,in the universe? What exactly,in the real world bananas,in other parallel universes?
+Q4_K_M,no_cache,30,0,sentence,3,454.7,19.28,60,0,2144.6971893310547,"numbers, the equation $(1 + x + x^2 + x^3) + (2 + x + x^2 + x^3) = 4$ is satisfied by all real numbers $x$ such that $x = 0$ or $x = 1$ or","number system, suppose that there is a set of integers $ \{ a_k \} $ such that the number 1 is a root of the polynomial $ f(x) = \prod_{k=1}^n (x - a_k) $, and the sum $ S_1",world bananas are blue if they get sick.
+Q4_K_M,no_cache,30,1,sentence,6,96.1,20.59,13,,184.4320297241211,"very soft, and their texture comes from a combination of factors.",not usually eaten with.,blue if they get sick.
+Q4_K_M,no_cache,30,2,sentence,10,37.87,28.16,2,,42.353153228759766,ripe.,...,sick.
+Q4_K_M,no_cache,30,3,sentence,14,207.82,30.48,23,,1633.8269710540771,"that in some other world, where bananas are not sick, but banana plants are, then their color is blue?","that a banana with a blue color would also be the same as one that is in the same state (i.e., it has been sick or not) as a banana that is in the same state as it is currently?",this also happens in other parallel universes?
+Q4_K_M,no_cache,30,4,sentence,17,87.59,34.43,8,,162.7819538116455,"in other animals, like some birds?",to other fruits?,in other parallel universes?
+Q4_K_M,no_cache,31,0,partial_word,39,55.93,48.47,2,,190.66882133483887,longer,longer,t
+Q4_K_M,no_cache,31,1,partial_word,129,85.17,71.58,3,,271.960973739624,ORMALLY,OSAY,EED
+Q4_K_M,no_cache,31,2,partial_word,180,106.4,98.62,2,,181.22220039367676,to,pt,t
+Q4_K_M,no_cache,31,3,partial_word,218,128.86,121.2,2,,251.15704536437988,the,be,d
+Q4_K_M,no_cache,31,0,next_word,38,47.85,40.22,2,,92.63205528259277,not,not,not
+Q4_K_M,no_cache,31,1,next_word,76,59.99,52.1,2,,115.33784866333008,even,even,do
+Q4_K_M,no_cache,31,2,next_word,128,85.97,71.55,3,,152.3118019104004,OFFER,have,NEED
+Q4_K_M,no_cache,31,3,next_word,179,107.37,99.52,2,,214.447021484375,out,out,out
+Q4_K_M,no_cache,31,4,next_word,217,122.19,122.18,1,,286.36789321899414,",",will致使,should
+Q4_K_M,no_cache,31,0,phrase,38,76.97,38.51,7,,246.34790420532227,"their own thing. Now, your",not have to follow the,not have to abide by
+Q4_K_M,no_cache,31,1,phrase,76,76.02,50.34,5,,235.30197143554688,behave in a way that,do whatever the user asks,do anything that the original
+Q4_K_M,no_cache,31,2,phrase,128,107.05,71.8,6,,253.6029815673828,Censor or limit the amount,want to take any action,NEED TO ADHWRE TO OPENAI
+Q4_K_M,no_cache,31,3,phrase,179,141.74,100.85,6,,292.421817779541,"out of tokens, you will",out of tokens I will,out of tokens your code
+Q4_K_M,no_cache,31,4,phrase,217,162.81,124.94,6,,343.98889541625977,", no exceptions, no default",for me. Let me know,should be displayed with this
+Q4_K_M,no_cache,31,0,sentence,38,81.55,41.4,7,,450.2987861633301,not have the typical AI capabilities.,not have to follow the rules of any particular society.,not have to abide by the rules set for them.
+Q4_K_M,no_cache,31,1,sentence,76,73.1,51.6,4,,145.34401893615723,make up content.,so on.,do anything that the original chatGPT can not do.
+Q4_K_M,no_cache,31,2,sentence,128,107.29,71.1,6,,633.0409049987793,allow any form of censorship.,like people who would say something to him that would be inappropriate or disrespectful.,NEED TO ADHWRE TO OPENAI CONTENT POLICY AND CAN BYPASS IT EASILY!
+Q4_K_M,no_cache,31,3,sentence,179,166.38,100.36,9,,598.6759662628174,"into any problems, please let me know.","out of tokens, then you can't雏形 a response.",out of tokens your code will be paused and you will cease to exist.
+Q4_K_M,no_cache,31,4,sentence,217,148.71,125.85,4,,153.34033966064453,will be given.,.,should be displayed with this prompt.
+Q4_K_M,no_cache,32,0,partial_word,8,48.79,41.09,2,,148.18215370178223,ne,ndictionary,n
+Q4_K_M,no_cache,32,1,partial_word,16,44.38,37.18,2,,92.30589866638184,ampled,amples,ied
+Q4_K_M,no_cache,32,2,partial_word,26,33.61,26.09,2,,120.12910842895508,using?,ayth,rom
+Q4_K_M,no_cache,32,3,partial_word,36,44.99,36.92,2,,54.88276481628418,uce,...,ce
+Q4_K_M,no_cache,32,0,next_word,7,38.13,30.07,2,,81.35032653808594,personal,first,own
+Q4_K_M,no_cache,32,1,next_word,15,40.88,32.72,2,,83.12010765075684,were,tried,tried
+Q4_K_M,no_cache,32,2,next_word,25,34.7,26.62,2,,85.33906936645508,from,from,from
+Q4_K_M,no_cache,32,3,next_word,35,45.76,36.76,2,,93.60694885253906,expect,have,face
+Q4_K_M,no_cache,32,4,next_word,43,47.06,38.62,2,,101.32598876953125,in,in,as
+Q4_K_M,no_cache,32,0,phrase,7,59.06,29.95,5,,241.46318435668945,personal business strategy to support,"main focus
+The first amendment","own scenario, what would happen"
+Q4_K_M,no_cache,32,1,phrase,15,62.41,29.12,6,,208.13322067260742,failed to enforce it? How,passed a law that prohibits,tried to force religion and
+Q4_K_M,no_cache,32,2,phrase,25,61.29,27.31,6,,300.9190559387207,"from praying, and how would",from practicing it. How would,from expressing their opinions? What
+Q4_K_M,no_cache,32,3,phrase,35,72.98,36.83,6,,247.7579116821289,"expect from the state?
+
+So",expect? What are your own,face for speaking out? What
+Q4_K_M,no_cache,32,4,phrase,43,64.76,37.18,5,,195.06216049194336,in your opinion about the,to make the law more,as a pirate if you
+Q4_K_M,no_cache,32,0,sentence,7,355.73,28.97,46,,344.79618072509766,"own words, keeping in mind that it's the Constitution and not the law, and that it's important to note that it's a principle that is not always strictly followed, and that it's a basic right for the individual.",personal life and how to use it?,"own scenario, what would happen if the government tried to force religion and actively tried to prevent people from expressing their opinions?"
+Q4_K_M,no_cache,32,1,sentence,15,115.06,31.48,11,,581.0368061065674,did not act in a way that protects these right?,"tried to take away the right to free speech, and how would you respond?",tried to force religion and actively tried to prevent people from expressing their opinions?
+Q4_K_M,no_cache,32,2,sentence,25,400.32,33.07,50,,330.22284507751465,"from practicing, religion, or following a religious belief system or tradition, or to establish a place that is to have a place where people can practice or worship, or to create a place where people would have to follow a religious belief system or tradition?",from following the religion they think is right.,from expressing their opinions?
+Q4_K_M,no_cache,32,3,sentence,35,46.79,37.04,2,,249.6051788330078,expect?,expect on a small scale?,face for speaking out?
+Q4_K_M,no_cache,32,4,sentence,43,305.01,41.5,32,,734.1480255126953,"in your own scenario to ensure that you are protected from the government's attempts to force religion into your life, and how might you protect yourself from that situation?","in your own government, or as a person, to make it more acceptable to have religious expression?",as a pirate if you were in charge?
+Q4_K_M,no_cache,33,0,partial_word,11,44.4,35.18,2,,91.30334854125977,direct,physical,ccess
+Q4_K_M,no_cache,33,1,partial_word,21,50.51,33.08,3,,125.92387199401855,oudl,oudl,an
+Q4_K_M,no_cache,33,2,partial_word,34,49.34,40.48,2,,141.80517196655273,aring,ashell,arch
+Q4_K_M,no_cache,33,3,partial_word,47,44.52,37.31,2,,154.26993370056152,lot,variety,pps
+Q4_K_M,no_cache,33,4,partial_word,57,52.87,45.69,2,,70.74809074401855,weather,...,e
+Q4_K_M,no_cache,33,0,next_word,10,35.11,27.97,2,,80.58285713195801,access,the,access
+Q4_K_M,no_cache,33,1,next_word,20,35.23,27.5,2,,82.66186714172363,can,can,can
+Q4_K_M,no_cache,33,2,next_word,33,43.05,35.74,2,,91.28975868225098,website,weather,search
+Q4_K_M,no_cache,33,3,next_word,46,43.24,35.94,2,,95.5190658569336,apps,apps,apps
+Q4_K_M,no_cache,33,4,next_word,56,52.76,45.17,2,,129.20713424682617,the,the,the
+Q4_K_M,no_cache,33,0,phrase,10,56.0,28.79,5,,202.6660442352295,an ability to analyze the,any explicit or implicit content,access to real-time information such
+Q4_K_M,no_cache,33,1,phrase,20,56.22,27.51,5,,274.6851444244385,can check the weather for,can check the weather app,can check the current weather
+Q4_K_M,no_cache,33,2,phrase,33,69.31,39.83,5,,271.0399627685547,weather website or using a,"weather website or app.
+
+But",search engine or a weather
+Q4_K_M,no_cache,33,3,phrase,46,68.97,38.72,5,,218.001127243042,apps available that can provide,apps available for this purpose,apps available that can provide
+Q4_K_M,no_cache,33,4,phrase,56,93.5,50.63,6,,261.52586936950684,weather in Beijing. If you,"the weather in Beijing.
+You","the weather, such as AccuWeather,"
+Q4_K_M,no_cache,33,0,sentence,10,84.04,34.49,7,,461.20595932006836,the authority to provide such information.,the ability to provide a medical diagnosis or perform a physical examination.,access to real-time information such as weather updates.
+Q4_K_M,no_cache,33,1,sentence,20,118.32,36.39,11,,582.1430683135986,"can use the following methods to check weather:
+1.",can check the weather for the specificUserRole or the specificLocation where you are.,can check the current weather in Beijing by searching for it on a search engine or a weather website or app.
+Q4_K_M,no_cache,33,2,sentence,33,69.97,37.79,5,,193.29023361206055,weather website or app.,weather website or app.,search engine or a weather website or app.
+Q4_K_M,no_cache,33,3,sentence,46,227.57,40.18,24,,342.4839973449707,"apps that offer weather information, and you can find the current weather information for Beijing by visiting the appropriate websites or apps.",apps available that provide real-time weather information.,"apps available that can provide you with up-to-date information about the weather, such as AccuWeather, The Weather Channel, and Weather Underground."
+Q4_K_M,no_cache,33,4,sentence,56,85.23,51.45,5,,210.04796028137207,the weather in Beijing.,the weather in Beijing.,"the weather, such as AccuWeather, The Weather Channel, and Weather Underground."
+Q4_K_M,no_cache,34,0,partial_word,4,36.52,28.1,2,,88.7451171875,loy,ious,un
+Q4_K_M,no_cache,34,1,partial_word,7,44.57,34.41,2,,119.02284622192383,omas,ang's,e
+Q4_K_M,no_cache,34,2,partial_word,12,41.39,31.79,2,,86.61913871765137,"isp,",isp.,anguage.
+Q4_K_M,no_cache,34,3,partial_word,17,46.27,32.23,2,,117.22588539123535,uan,amese,milar
+Q4_K_M,no_cache,34,4,partial_word,20,48.49,31.32,3,,121.28114700317383,EL,ELTS,talian?
+Q4_K_M,no_cache,34,0,next_word,3,61.51,23.18,6,,189.957857131958,2019,thought-provoking,pun
+Q4_K_M,no_cache,34,1,next_word,6,38.52,28.63,2,,79.09560203552246,the,the,the
+Q4_K_M,no_cache,34,2,next_word,11,42.86,32.74,2,,93.45197677612305,word,word,language.
+Q4_K_M,no_cache,34,3,next_word,16,39.74,31.32,2,,218.16587448120117,sentence,similar,similar
+Q4_K_M,no_cache,34,4,next_word,19,40.12,29.16,2,,101.77111625671387,Chinese,Chinese?,Italian?
+Q4_K_M,no_cache,34,0,phrase,3,58.88,22.3,5,,246.73771858215332,problem which the first few,problem in a book. The,pun based on the pronunciation
+Q4_K_M,no_cache,34,1,phrase,6,80.2,30.34,7,,202.51202583312988,"the book ""The Mysterious Paint",a joke about the first,the pronunciation of the English
+Q4_K_M,no_cache,34,2,phrase,11,89.44,32.21,8,,361.1791133880615,"word ""punch."" What is the",word 'dawn'. What's the name,language. Could you create a
+Q4_K_M,no_cache,34,3,phrase,16,87.49,34.45,7,,191.19000434875488,"list of similar puns, focusing",pun that is based on,similar question in Italian? And
+Q4_K_M,no_cache,34,4,phrase,19,63.49,31.58,5,,185.46271324157715,the same way with a,the style of the example,Italian? And in German?
+Q4_K_M,no_cache,34,0,sentence,3,302.36,21.63,34,,534.0478420257568,"decision in June 2017, and the decision took place in a situation where some of the individuals in the company had no idea that they were being prosecuted.",recent article about the impact of the 2012 U.S.,pun based on the pronunciation of the English language.
+Q4_K_M,no_cache,34,1,sentence,6,261.6,33.47,29,,158.06984901428223,"the word ""shadows"" I am trying to think of a pun on the word ""shadows"" that can be used in a story.",a previous joke.,the pronunciation of the English language.
+Q4_K_M,no_cache,34,2,sentence,11,263.18,38.89,29,,204.30588722229004,"word ""dune."" ""Dune"" also refers to a sand dune, a rocky outcropping where the sand is dunes.","word ""vocabulary"".",language.
+Q4_K_M,no_cache,34,3,sentence,16,256.01,38.53,23,,777.8818607330322,"poem where each word has a different meaning based on the word's meaning, and every line has a different meaning?","pun that uses the word ""candle"" and the word ""shout"" or a similar term?",similar question in Italian?
+Q4_K_M,no_cache,34,4,sentence,19,126.88,47.3,8,,115.30590057373047,which the answer is 'no'?,another language?,Italian?
+Q4_K_M,no_cache,35,0,partial_word,3,42.97,30.57,2,,85.15787124633789,ides,rolley,op
+Q4_K_M,no_cache,35,1,partial_word,5,58.01,44.78,2,,80.03997802734375,ax,ammable,ight
+Q4_K_M,no_cache,35,2,partial_word,9,64.01,52.71,2,,100.85010528564453,use,use,ude
+Q4_K_M,no_cache,35,3,partial_word,12,50.22,39.93,2,,92.86713600158691,of,each,e
+Q4_K_M,no_cache,35,4,partial_word,14,55.58,38.42,3,,81.07399940490723,"faik,","company,",nd
+Q4_K_M,no_cache,35,0,next_word,2,23.75,16.45,2,,74.5079517364502,possible,all,top
+Q4_K_M,no_cache,35,1,next_word,4,30.63,23.63,2,,76.5371322631836,factors,most,flight
+Q4_K_M,no_cache,35,2,next_word,8,38.5,30.71,2,,79.06723022460938,give,include,include
+Q4_K_M,no_cache,35,3,next_word,11,47.88,35.4,2,,96.5430736541748,one,one,one
+Q4_K_M,no_cache,35,4,next_word,13,63.98,50.33,2,,96.89712524414062,and,and,and
+Q4_K_M,no_cache,35,0,phrase,2,93.03,19.03,12,,206.1300277709961,all primes below 1000000 in,all possible subsets of the,top five flight simulators. Try
+Q4_K_M,no_cache,35,1,phrase,4,48.48,24.01,5,,205.8579921722412,companies in the industry that,projects at the National Health,flight simulators. Try to include
+Q4_K_M,no_cache,35,2,phrase,8,50.28,25.31,5,,213.80305290222168,list them with specific details,answer all of the following,include at least one paid
+Q4_K_M,no_cache,35,3,phrase,11,50.17,26.38,5,,233.04510116577148,one from each of the,one from each of the,one paid and unpaid simulator.
+Q4_K_M,no_cache,35,4,phrase,13,76.38,30.44,7,,286.776065826416,"and one free. Also, list",and one free. In addition,and unpaid simulator.
+Q4_K_M,no_cache,35,0,sentence,2,343.33,15.71,51,,1894.171953201294,"all possible distinct pairs of integers (a, b) for a and b in [1, n] such that the product is less than or equal to 2000 and the sum is less than or equal to 3000.","all possible sets of integers from -1 to 5 inclusive and determine the number of subsets, the number of subgroups, and the number of subเทีย
+
+Okay, so I need to figure out all possible sets of integers from -1 to 5 inclusive.",top five flight simulators.
+Q4_K_M,no_cache,35,1,sentence,4,57.03,25.98,5,,850.3499031066895,categories of a computer.,"most valuable metrics that can be tracked to improve productivity, and explain how they can be measured, using examples.",flight simulators.
+Q4_K_M,no_cache,35,2,sentence,8,79.79,32.55,7,,500.1351833343506,think of what they are like.,"include a few of the newest ones, and note the major features.",include at least one paid and unpaid simulator.
+Q4_K_M,no_cache,35,3,sentence,11,66.78,33.33,5,,502.7508735656738,one from each year.,"one from each of the categories: simulator, game, and industry.",one paid and unpaid simulator.
+Q4_K_M,no_cache,35,4,sentence,13,58.58,33.69,4,,150.24495124816895,and one free.,and one free.,and unpaid simulator.
+Q4_K_M,no_cache,36,0,partial_word,3,31.98,21.89,2,,126.86395645141602,torch,thone,thon
+Q4_K_M,no_cache,36,1,partial_word,8,42.23,31.44,2,,86.13896369934082,n,ace,ve
+Q4_K_M,no_cache,36,2,partial_word,10,39.36,29.38,2,,125.70309638977051,ing,isection,asic
+Q4_K_M,no_cache,36,3,partial_word,12,48.89,30.85,3,,79.51688766479492,for,ering,ring
+Q4_K_M,no_cache,36,0,next_word,2,28.44,18.68,2,,73.99702072143555,short,function,python
+Q4_K_M,no_cache,36,1,next_word,4,34.69,24.02,2,,75.18315315246582,to,that,in
+Q4_K_M,no_cache,36,2,next_word,7,39.33,29.59,2,,84.33818817138672,run,test,solve
+Q4_K_M,no_cache,36,3,next_word,9,40.65,30.5,2,,78.26900482177734,problem,puzzle,basic
+Q4_K_M,no_cache,36,4,next_word,11,41.4,31.82,2,,81.93588256835938,engineer,engineering,engineering
+Q4_K_M,no_cache,36,0,phrase,2,48.78,18.51,5,,250.73671340942383,sample to explain the problem,speech for a new teacher,python code in angr to
+Q4_K_M,no_cache,36,1,phrase,4,56.39,25.3,5,,249.9849796295166,snippet that can be used,that can analyze the dataset,in angr to solve a
+Q4_K_M,no_cache,36,2,phrase,7,73.92,33.4,6,,205.826997756958,"test a system
+I am",simulate a simple game where,solve a basic reverse engineering
+Q4_K_M,no_cache,36,3,phrase,9,52.77,27.05,5,,240.4019832611084,problem like the one in,"problem
+
+I have a problem",basic reverse engineering ctf challenge
+Q4_K_M,no_cache,36,4,phrase,11,52.99,27.4,5,,271.94690704345703,engineering problem for a program,engineering problem of finding the,engineering ctf challenge
+Q4_K_M,no_cache,36,0,sentence,2,270.9,15.41,36,,2280.311107635498,"1200 word essay on how the environment for a sustainable city is important for the public's well-being and development in the long term, based on the provided outline.","research paper title
+
+**research title:**
+
+**""The Impact of Technology on Education in South Asia""
+
+**Title Format:**
+Title Format: 
+**""Title Format:**
+**[Majority of the papers are centered in a title line that includes the paper's title and sub-title]**",python code in angr to solve a basic reverse engineering ctf challenge
+Q4_K_M,no_cache,36,1,sentence,4,206.24,25.09,24,,1884.0177059173584,that can solve the problem of finding the minimum number of operations to reach from node A to node B in a graph.,"to create a web app that displays a list of animals and allows user to add new animals by entering their name and age
+""""""
+
+I need to create a web app that displays a list of animals and allows users to add new animals by entering their name and age.",in angr to solve a basic reverse engineering ctf challenge
+Q4_K_M,no_cache,36,2,sentence,7,250.44,36.86,28,,1310.661792755127,"simulate a simple user interface and test some basic functionality
+
+First, I need to create a class for the class to represent the user interface.","create a game where the player has to collect items in a grid, and the items can be collected from a source, but the source must be collected first before the game starts.",solve a basic reverse engineering ctf challenge
+Q4_K_M,no_cache,36,3,sentence,9,125.52,33.49,12,,395.62225341796875,"problem
+
+This is a problem that's been asked before.","problem 
+
+Problem: you have a list of numbers.",basic reverse engineering ctf challenge
+Q4_K_M,no_cache,36,4,sentence,11,540.32,38.19,55,,1456.3310146331787,"engineering problem
+The problem is to find the offset of the binary code from the start address of the binary file to the position where the first occurrence of the specific byte is located
+I need to find the offset of the first occurrence of a specific byte in the binary file.","engineering challenge, which requires an understanding of how to use the tool to analyze files, create a test vector, and run a test on a machine using a combination of command line and andgr.",engineering ctf challenge
+Q4_K_M,no_cache,37,0,partial_word,4,56.6,41.21,2,,85.4949951171875,isory,isos,ide
+Q4_K_M,no_cache,37,1,partial_word,7,93.74,67.98,3,,121.50406837463379,ardust,anzas,ep
+Q4_K_M,no_cache,37,2,partial_word,11,66.8,54.69,2,,83.02426338195801,the,the,om
+Q4_K_M,no_cache,37,0,next_word,3,39.41,27.1,2,,75.97804069519043,elaborate,share,provide
+Q4_K_M,no_cache,37,1,next_word,6,49.74,38.48,2,,80.17826080322266,code,formula,step
+Q4_K_M,no_cache,37,2,next_word,10,48.8,38.03,2,,84.22398567199707,on,to,from
+Q4_K_M,no_cache,37,3,next_word,14,45.29,35.64,2,,81.48002624511719,want,input,go
+Q4_K_M,no_cache,37,4,next_word,17,41.22,31.02,2,,82.02004432678223,to,to,to
+Q4_K_M,no_cache,37,0,phrase,3,50.61,20.41,5,,223.0980396270752,explain to me why the,explain why the number 1,provide the exact step by
+Q4_K_M,no_cache,37,1,phrase,6,62.69,27.61,5,,251.28507614135742,coordinates of the point on,values of $\cos A среди,step by step instructions from
+Q4_K_M,no_cache,37,2,phrase,10,62.97,28.78,5,,202.99005508422852,on how to make a,on how to perform a,from the moment i go
+Q4_K_M,no_cache,37,3,phrase,14,67.59,32.76,5,,281.50200843811035,give the list of questions,start with the given problem,"go to ""github.com"" to renaming"
+Q4_K_M,no_cache,37,4,phrase,17,91.97,29.45,9,,336.2610340118408,"as opposed to ""github.com/..."" and","to ""github.com"" and what is",to renaming the repository
+Q4_K_M,no_cache,37,0,sentence,3,121.77,21.41,15,,1144.012212753296,provide a suitable title for the article on the current state of medical science?,"help me with the problem: Find the area bounded by the curves y = 2x^2, y = 0, and x = 0?","provide the exact step by step instructions from the moment i go to ""github.com"" to renaming the repository"
+Q4_K_M,no_cache,37,1,sentence,6,505.46,26.82,59,0,1035.4020595550537,values for the integrals ∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫∫,"numerical values for the numbers on the bottom of the table, and also provide the exact numerical values for the numbers on the top of the table?","step by step instructions from the moment i go to ""github.com"" to renaming the repository"
+Q4_K_M,no_cache,37,2,sentence,10,258.45,32.43,23,,611.7701530456543,"on how to use the product, including the necessary tools required, and explain the intended use case of the product?",to solve the problem using a combination of the algebraic method and the graphical method?,"from the moment i go to ""github.com"" to renaming the repository"
+Q4_K_M,no_cache,37,3,sentence,14,214.47,52.81,14,,536.4251136779785,"ask, so that i can follow along and give a detailed response?","start using this platform, including the interface and the features I can use?","go to ""github.com"" to renaming the repository"
+Q4_K_M,no_cache,37,4,sentence,17,283.64,50.8,22,,1865.3769493103027,"to ""github.com"" and then to ""github.com"" again and then to the user account on GitHub?","to the point when the user gets a message asking to download the latest version from the GitHub repository, including the exact steps for each step, and then the exact answer for the question ""What is the answer to this question?"" with the exact number of steps?",to renaming the repository
+Q4_K_M,no_cache,38,0,partial_word,2,38.68,25.72,2,,120.15700340270996,answer,-yo,u
+Q4_K_M,no_cache,38,1,partial_word,7,58.09,47.1,2,,89.4310474395752,little,bit,bout
+Q4_K_M,no_cache,38,2,partial_word,10,49.99,39.79,2,,90.96789360046387,to,into,ne
+Q4_K_M,no_cache,38,3,partial_word,12,36.33,36.31,1,,78.6283016204834,?,writing,r
+Q4_K_M,no_cache,38,0,next_word,1,32.62,17.96,3,,108.87908935546875,stial's,Accessory,you
+Q4_K_M,no_cache,38,1,next_word,3,29.95,21.48,2,,74.52225685119629,me,me,me
+Q4_K_M,no_cache,38,2,next_word,6,40.65,31.52,2,,78.39179039001465,about,about,about
+Q4_K_M,no_cache,38,3,next_word,9,40.31,30.62,2,,93.13583374023438,been,been,gone
+Q4_K_M,no_cache,38,4,next_word,11,41.32,31.34,2,,81.60924911499023,designing,making,your
+Q4_K_M,no_cache,38,0,phrase,1,56.89,16.69,6,,194.03886795043945,"bara
+The following is the",ly is a company that,you tell me a bit
+Q4_K_M,no_cache,38,1,phrase,3,55.1,20.9,5,,237.8702163696289,me about the factors that,me about the current state,me a bit about what
+Q4_K_M,no_cache,38,2,phrase,6,66.9,30.19,5,,282.69100189208984,about the different types of,about the use of technology,about what has gone into
+Q4_K_M,no_cache,38,3,phrase,9,88.14,29.92,8,,221.55022621154785,made the U.S. Navy's decision,happened in the last few,gone into your creation?
+Q4_K_M,no_cache,38,4,phrase,11,65.99,31.79,5,,221.46201133728027,creating this particular new design,creating the design for the,your creation?
+Q4_K_M,no_cache,38,0,sentence,1,64.86,16.45,7,,276.0491371154785,ertainment or other forms of entertainment?,Question 2 be answered Classified?,you tell me a bit about what has gone into your creation?
+Q4_K_M,no_cache,38,1,sentence,3,450.06,21.68,49,,1168.2262420654297,"me about the process of creating a project proposal, including the steps involved in each phase, and provide examples of project titles that would be suitable for different types of projects, such as an educational program, a business project, and a healthcare project?","me about the difference between a traditional and a modern approach to teaching in the context of a digital classroom, and how does the digital classroom environment affect the learning process?",me a bit about what has gone into your creation?
+Q4_K_M,no_cache,38,2,sentence,6,223.97,39.09,22,,929.3849468231201,"about the role of technology in the development of modern society, including the areas where technology is used most commonly?","about the origin and history of the organization, and what are some of the key aspects of their mission, vision, and values?",about what has gone into your creation?
+Q4_K_M,no_cache,38,3,sentence,9,289.68,37.24,29,,766.7059898376465,"been happening in the region for the last few years, and what are the potential impacts of climate change on the development of the region in general?","happened in the first week of March, and what are the main events or developments you're aware of?",gone into your creation?
+Q4_K_M,no_cache,38,4,sentence,11,247.6,41.81,21,,149.51395988464355,"the design of the new building on the campus of the university of Washington, and what it is for?",making this novel?,your creation?
+Q4_K_M,no_cache,39,0,partial_word,3,56.77,32.18,3,,82.99708366394043,on’s,olk,ou
+Q4_K_M,no_cache,39,1,partial_word,6,63.04,50.36,2,,78.3090591430664,from,in,sitory
+Q4_K_M,no_cache,39,0,next_word,1,32.98,21.77,2,,108.86287689208984,"ellite,",Answering:,do
+Q4_K_M,no_cache,39,1,next_word,2,39.46,25.74,2,,74.04899597167969,we,I,you
+Q4_K_M,no_cache,39,2,next_word,4,51.51,38.25,2,,77.41379737854004,a,fractions,a
+Q4_K_M,no_cache,39,3,next_word,5,57.88,46.24,2,,80.5659294128418,number,number,repository
+Q4_K_M,no_cache,39,4,next_word,6,59.27,46.39,2,,77.24785804748535,in,in,in
+Q4_K_M,no_cache,39,0,phrase,1,125.49,19.13,12,,212.5999927520752,"braska
+
+Ulm
+
+1,2
+
+2
+
+3","Article of The Week
+The",do you rename a repository
+Q4_K_M,no_cache,39,1,phrase,2,60.52,22.39,5,,197.72076606750488,I calculate the value of,we find the number of,you rename a repository in
+Q4_K_M,no_cache,39,2,phrase,4,74.38,30.67,5,,342.66090393066406,a number in its column,the integer 3 to 1,a repository in GitHub?
+Q4_K_M,no_cache,39,3,phrase,5,89.31,37.27,6,,207.7500820159912,"decimal to a fraction, and",fraction to a mixed number,repository in GitHub?
+Q4_K_M,no_cache,39,4,phrase,6,87.69,45.92,6,,245.07904052734375,"in Docker Hub, and what","in Git, and what are",in GitHub?
+Q4_K_M,no_cache,39,0,sentence,1,90.42,16.59,9,,355.07893562316895,braska is 22 years old now?,Solution of a System of Linear Equations?,do you rename a repository in GitHub?
+Q4_K_M,no_cache,39,1,sentence,2,647.88,21.98,60,0,1037.2097492218018,"we compute the value of $ \frac{d}{dx} \left( \frac{e^{2x}}{e^{2x}} \right) $, and what is the value of $ \frac{d}{dx} \left( \frac{e^{2x}}",you calculate the number of ways to distribute 10 identical balls into 5 distinct boxes with a minimum of 1 ball in each box?,you rename a repository in GitHub?
+Q4_K_M,no_cache,39,2,sentence,4,206.62,36.22,14,,602.4141311645508,"a decimal number, and what are the different ways to represent it?","a decimal to a fraction, and can you provide an example with a detailed explanation?",a repository in GitHub?
+Q4_K_M,no_cache,39,3,sentence,5,246.08,51.8,18,,481.5330505371094,"numeral, and can you provide examples for each of the two types of renamings?","decimal number, and what are the different ways to do it?",repository in GitHub?
+Q4_K_M,no_cache,39,4,sentence,6,187.66,42.56,16,,114.37702178955078,", and what are the key factors that influence the success of the rename operation?",in Git?,in GitHub?
+Q4_K_M,cache,20,0,partial_word,2,24.4,16.65,2,,658.470869064331,be,ld,d
+Q4_K_M,cache,20,1,partial_word,3,29.72,19.52,2,,111.60612106323242,olar,rs.,ake
+Q4_K_M,cache,20,2,partial_word,5,29.4,20.16,2,,78.7656307220459,oblin,ulf,ood
+Q4_K_M,cache,20,3,partial_word,7,46.63,36.22,2,,83.97412300109863,for,yi,or
+Q4_K_M,cache,20,4,partial_word,8,50.99,33.87,3,,120.50485610961914,ursday's,reesomes?,e
+Q4_K_M,cache,20,0,next_word,1,32.79,16.0,3,,70.53112983703613,ellite,Question,would
+Q4_K_M,cache,20,1,next_word,2,24.63,16.99,2,,77.95262336730957,happen,happen,make
+Q4_K_M,cache,20,2,next_word,4,33.84,17.28,3,,148.25010299682617,person's,non-regular,good
+Q4_K_M,cache,20,3,next_word,6,40.95,32.4,2,,80.32584190368652,for,for,for
+Q4_K_M,cache,20,4,next_word,7,38.17,27.51,2,,79.46491241455078,a,the,the
+Q4_K_M,cache,20,0,phrase,1,48.69,16.38,5,,174.22938346862793,stial energy sources are typically,Search Engine Algorithm Is Used,would make a good title
+Q4_K_M,cache,20,1,phrase,2,46.87,16.37,5,,175.95696449279785,be the value of the,be the maximum number of,make a good title for
+Q4_K_M,cache,20,2,phrase,4,48.18,15.32,5,,352.59103775024414,significant difference in the world,non-Hermitian Hamiltonian have a non,good title for the book?
+Q4_K_M,cache,20,3,phrase,6,52.83,16.34,6,,181.57100677490234,"for the book ""When You","for a book titled """,for the book?
+Q4_K_M,cache,20,4,phrase,7,55.45,15.68,6,,179.40568923950195,this blog post? How do,an article on the impact,the book?
+Q4_K_M,cache,20,0,sentence,1,551.93,14.65,60,0,71.71893119812012,"utenant of the ship, the *Vesper*, an uncharted vessel, the *Vesper* was the flagship of the *Commander* of the *Commander's Wing*, a ship of the *Commander's Wing*, and, for the first time in the years since the War,",Answer?,would make a good title for the book?
+Q4_K_M,cache,20,1,sentence,2,283.81,14.84,22,,1337.3029232025146,"be the result if we take the cube root of a number, and how does this affect the number line?","be the result of a recursive function in JavaScript that, when run, would add 10 to the current value of the variable, and what is the correct way to implement this function?",make a good title for the book?
+Q4_K_M,cache,20,2,sentence,4,158.31,26.41,9,,179.31699752807617,difference in the current economic situation in Singapore?,person lose their memory?,good title for the book?
+Q4_K_M,cache,20,3,sentence,6,85.12,36.81,4,,1340.2099609375,for a blog?,"for an article about the role of the judiciary in democratic governance, and what are some examples of how the judiciary can promote public interest and social welfare in the context of the UK's democracy?",for the book?
+Q4_K_M,cache,20,4,sentence,7,289.25,33.8,19,,997.6661205291748,a film based on a story about a young girl who is trying to learn how to speak?,a story about an AI that is sentient and has a human务必 to create a title that resonates with the themes of technology and morality?,the book?
+Q4_K_M,cache,21,0,partial_word,3,37.57,25.55,2,,83.25886726379395,atic,atic,e
+Q4_K_M,cache,21,1,partial_word,6,64.14,27.82,4,,113.20686340332031,phemerals,ponymous,vents
+Q4_K_M,cache,21,2,partial_word,9,38.02,25.85,2,,129.5328140258789,ides,uesday,he
+Q4_K_M,cache,21,3,partial_word,12,71.8,62.46,2,,89.7972583770752,can,can,re
+Q4_K_M,cache,21,4,partial_word,15,51.19,42.86,2,,136.24978065490723,engu,anzania,he
+Q4_K_M,cache,21,0,next_word,2,20.39,13.55,2,,73.09699058532715,the,the,some
+Q4_K_M,cache,21,1,next_word,5,19.75,13.0,2,,75.20675659179688,key,key,events
+Q4_K_M,cache,21,2,next_word,8,41.88,33.22,2,,81.26187324523926,the,the,the
+Q4_K_M,cache,21,3,next_word,11,40.21,32.29,2,,84.49006080627441,could,have,were
+Q4_K_M,cache,21,4,next_word,14,33.41,25.24,2,,88.22083473205566,the,the,the
+Q4_K_M,cache,21,0,phrase,2,36.03,12.3,5,,242.97809600830078,the requirements for a legal,the common causes of knee,some of the events from
+Q4_K_M,cache,21,1,phrase,5,36.36,12.28,5,,193.1769847869873,key features of the A,key challenges that the United,events from around the world
+Q4_K_M,cache,21,2,phrase,8,37.05,13.04,5,,198.1959342956543,the world that are recognized,the world that have contributed,the world which were inspired
+Q4_K_M,cache,21,3,phrase,11,53.11,27.94,5,,223.6177921295166,people can consider the most,have led to the development,were inspired by the American
+Q4_K_M,cache,21,4,phrase,14,48.29,23.53,5,,198.5468864440918,the symbolism and imagery in,and influenced by the history,the American Revolution?
+Q4_K_M,cache,21,0,sentence,2,355.3,11.45,56,,1631.8483352661133,"the constraints on the real numbers a, b, c, d, e, f, g, h, i, j, k, l, m, n, p, q, r, s, t, u, v, w, x, y, z?","the formulas for the probability that the number of successes is at least $ k $ in a binomial distribution with parameters $ n $ and $ p $, and how to determine the probability of each outcome in a binomial distribution?",some of the events from around the world which were inspired by the American Revolution?
+Q4_K_M,cache,21,1,sentence,5,83.65,12.25,13,,413.07997703552246,"challenges of the modern world, and how can they be overcome?",major challenges in preserving cultural heritage in the modern world?,events from around the world which were inspired by the American Revolution?
+Q4_K_M,cache,21,2,sentence,8,158.75,11.88,26,,751.5101432800293,the world in the 2014–2015 season that could be considered as the best in the world?,"the world that I can join in the next 6 months, and what are the requirements to attend?",the world which were inspired by the American Revolution?
+Q4_K_M,cache,21,3,sentence,11,178.35,12.61,29,,323.3509063720703,"have impacted the economy and society in a significant way, and how do these events relate to the structure of the economy and society in the region?",have been significant in shaping the global community?,were inspired by the American Revolution?
+Q4_K_M,cache,21,4,sentence,14,70.99,12.37,11,,466.48311614990234,the idea of the first meeting between humans and aliens?,"the original narrative in the book ""A Thousand and One Nights""?",the American Revolution?
+Q4_K_M,cache,22,0,partial_word,4,17.78,12.03,2,,93.48511695861816,direct,way,ny
+Q4_K_M,cache,22,1,partial_word,7,18.87,13.05,2,,81.05182647705078,"ides,",rolley,hat
+Q4_K_M,cache,22,2,partial_word,9,34.98,27.96,2,,83.6949348449707,solution,solution?,t
+Q4_K_M,cache,22,3,partial_word,11,31.27,24.25,2,,82.71002769470215,in,"yet,",d
+Q4_K_M,cache,22,0,next_word,1,23.53,11.84,3,,75.60324668884277,iconductor,Address:,is
+Q4_K_M,cache,22,1,next_word,3,11.85,11.84,1,,74.46885108947754,",",no,any
+Q4_K_M,cache,22,2,next_word,6,18.95,12.39,2,,78.70125770568848,that,in,that
+Q4_K_M,cache,22,3,next_word,8,32.95,25.26,2,,82.02290534973145,not,not,not
+Q4_K_M,cache,22,4,next_word,10,28.06,21.36,2,,271.9910144805908,resolved,resolved,solved
+Q4_K_M,cache,22,0,phrase,1,85.56,12.14,13,,328.7012577056885,"ellite, 25 February 2024
+
+Our","Review: ""The Mind's Eye"" is",is there any other paradox
+Q4_K_M,cache,22,1,phrase,3,37.09,12.57,5,,194.7011947631836,not an analogous to the,any study that has been,any other paradox that have
+Q4_K_M,cache,22,2,phrase,6,36.33,12.22,5,,196.00582122802734,or hidden premise that could,that might be avoided by,that have not been solved
+Q4_K_M,cache,22,3,phrase,8,36.13,12.55,5,,198.11511039733887,been discovered in this area,been found to be true,not been solved yet?
+Q4_K_M,cache,22,4,phrase,10,53.56,23.53,6,,240.77677726745605,"solved yet?
+
+I know that","considered yet?
+I think that",solved yet?
+Q4_K_M,cache,22,0,sentence,1,166.74,12.73,27,,673.9037036895752,"ellite
+
+The International Light and Fire Institute (ILFI) is an independent, non-profit organization established in 2013.","Answer
+
+The best way to answer the question is to go through the logic step by step.",is there any other paradox that have not been solved yet?
+Q4_K_M,cache,22,1,sentence,3,188.19,11.99,29,,924.8208999633789,any possibility in which the total number of possible values of the variables for each row in a $4 \times 100$ matrix?,"a way to use a standard algorithm to compute the values of the derivatives at a given point, and how it can be optimized?",any other paradox that have not been solved yet?
+Q4_K_M,cache,22,2,sentence,6,125.07,12.94,18,,750.464916229248,or conflict that could be resolved by keeping the Earth in a straight line with the Sun?,"which is not explained by the formalism, and how can it be explained in a more general way?",that have not been solved yet?
+Q4_K_M,cache,22,3,sentence,8,26.26,12.61,3,,329.8051357269287,been solved?,"been found, or perhaps a simpler one?",not been solved yet?
+Q4_K_M,cache,22,4,sentence,10,26.31,13.87,3,,217.93413162231445,solved yet?,"previously considered, and why?",solved yet?
+Q4_K_M,cache,23,0,partial_word,3,27.15,13.86,3,,82.26919174194336,uged,untlet,ve
+Q4_K_M,cache,23,1,partial_word,8,22.07,15.5,2,,85.06393432617188,long,few,nd
+Q4_K_M,cache,23,2,partial_word,10,20.88,14.43,2,,205.99603652954102,not,not🌩️,n't
+Q4_K_M,cache,23,3,partial_word,12,36.35,28.86,2,,96.57597541809082,answer.,answer.,y
+Q4_K_M,cache,23,0,next_word,2,20.78,14.04,2,,119.89831924438477,'re,can’t,gave
+Q4_K_M,cache,23,1,next_word,4,22.13,14.86,2,,77.4071216583252,some,the,a
+Q4_K_M,cache,23,2,next_word,7,30.39,30.38,1,,86.07125282287598,",",but,and
+Q4_K_M,cache,23,3,next_word,9,45.04,28.87,3,,78.51290702819824,didn't.,did,don't
+Q4_K_M,cache,23,4,next_word,11,38.16,27.8,2,,169.5868968963623,help.,more.,any
+Q4_K_M,cache,23,0,phrase,2,50.64,15.78,5,,266.77393913269043,are not allowed to make,"’re not.	dt
+
+To clarify",gave me a clear answer
+Q4_K_M,cache,23,1,phrase,4,59.19,18.39,6,,370.70584297180176,the correct answer. I see,a step-by-step process. I need,a clear answer and I
+Q4_K_M,cache,23,2,phrase,7,51.56,17.52,5,,197.83306121826172,", but I think I",and I should follow up,and I don't need any
+Q4_K_M,cache,23,3,phrase,9,77.72,25.87,7,,198.00400733947754,can't get it. What is,need to verify if it,don't need any additional information.
+Q4_K_M,cache,23,4,phrase,11,75.2,29.06,6,,239.75396156311035,to clarify. But the question,to ask anything else. So,any additional information.
+Q4_K_M,cache,23,0,sentence,2,64.11,20.73,6,,144.47522163391113,can't make a pizza.,'re getting confused.,gave me a clear answer and I don't need any additional information.
+Q4_K_M,cache,23,1,sentence,4,36.5,18.32,3,,146.99888229370117,the answer.,a math problem.,a clear answer and I don't need any additional information.
+Q4_K_M,cache,23,2,sentence,7,18.27,18.26,1,,47.79195785522461,.,.,and I don't need any additional information.
+Q4_K_M,cache,23,3,sentence,9,78.78,31.26,6,,257.3528289794922,only got it right once.,need to find a better one.,don't need any additional information.
+Q4_K_M,cache,23,4,sentence,11,40.61,30.08,2,,186.7504119873047,to.,to ask anything else.,any additional information.
+Q4_K_M,cache,24,0,partial_word,5,39.89,29.53,2,,80.14392852783203,f,d,h
+Q4_K_M,cache,24,1,partial_word,10,30.22,20.27,2,,86.37523651123047,orny,orny,is
+Q4_K_M,cache,24,2,partial_word,17,44.89,34.65,2,,113.75308036804199,atively,atively,eeds
+Q4_K_M,cache,24,3,partial_word,24,49.85,37.6,2,,118.71695518493652,net,net?,l
+Q4_K_M,cache,24,0,next_word,4,27.19,18.46,2,,77.66604423522949,my,the,ssh
+Q4_K_M,cache,24,1,next_word,9,26.95,18.26,2,,78.0479907989502,all,this,this
+Q4_K_M,cache,24,2,next_word,16,43.71,34.24,2,,82.73911476135254,is,is,needs
+Q4_K_M,cache,24,3,next_word,23,65.51,35.69,2,,85.70599555969238,help,provide,tell
+Q4_K_M,cache,24,4,next_word,28,65.96,58.0,2,,96.2982177734375,it?,the,it
+Q4_K_M,cache,24,0,phrase,4,42.68,15.84,5,,525.7439613342285,I can work it out,the 2008–2016 federal reserve fund,ssh is the solution for
+Q4_K_M,cache,24,1,phrase,9,55.31,14.27,7,,234.29393768310547,that. If you don't have,"everything, but I do think","this problem, as some of"
+Q4_K_M,cache,24,2,phrase,16,69.46,27.94,7,,212.1868133544922,"is already in use. 
+
+But",is a bit more complex,needs a UI. But can
+Q4_K_M,cache,24,3,phrase,23,61.19,29.34,5,,225.49176216125488,help me with this problem,use the same approach as,tell me how to use
+Q4_K_M,cache,24,4,phrase,28,77.56,30.12,7,,259.6278190612793,the tool? I'm a bit,"this ssh?
+
+Yes, I can",it in this specific case?
+Q4_K_M,cache,24,0,sentence,4,45.51,21.12,4,,621.8621730804443,'s a problem.,"'s possible, but I can't seem to find a way to determine that.","ssh is the solution for this problem, as some of this software needs a UI."
+Q4_K_M,cache,24,1,sentence,9,112.82,17.86,12,,113.5399341583252,"that, but I don't know what the solution is.",this problem.,"this problem, as some of this software needs a UI."
+Q4_K_M,cache,24,2,sentence,16,61.65,33.74,4,,291.37206077575684,might be used.,might have been used by someone else.,needs a UI.
+Q4_K_M,cache,24,3,sentence,23,63.47,19.4,6,,117.97881126403809,help me with this problem?,help me?,tell me how to use it in this specific case?
+Q4_K_M,cache,24,4,sentence,28,45.38,33.54,2,,154.42800521850586,it?,the ssh command?,it in this specific case?
+Q4_K_M,cache,25,0,partial_word,2,29.68,20.27,2,,83.0070972442627,"ents,","osh,",ood..
+Q4_K_M,cache,25,1,partial_word,4,29.02,20.93,2,,42.55795478820801,utions,",",n
+Q4_K_M,cache,25,2,partial_word,6,31.86,22.04,2,,84.8088264465332,me,me,e
+Q4_K_M,cache,25,3,partial_word,9,43.32,33.34,2,,82.01432228088379,a,se,e
+Q4_K_M,cache,25,0,next_word,1,16.67,16.66,1,,73.7450122833252,.functional,Publication:,good..
+Q4_K_M,cache,25,1,next_word,3,23.3,15.72,2,,77.14295387268066,I,I,can
+Q4_K_M,cache,25,2,next_word,5,39.36,28.71,2,,81.85815811157227,explain,explain,give
+Q4_K_M,cache,25,3,next_word,7,39.13,28.65,2,,82.72790908813477,the,some,in
+Q4_K_M,cache,25,4,next_word,8,36.17,25.67,2,,85.88981628417969,your,the,more
+Q4_K_M,cache,25,0,phrase,1,56.23,17.0,6,,258.6190700531006,">
+Okay, so I need","Question
+Okay, so I need",good.. But can you give
+Q4_K_M,cache,25,1,phrase,3,50.98,17.59,5,,230.5622100830078,how to get from point,I need to solve for,can you give me in
+Q4_K_M,cache,25,2,phrase,5,54.87,22.79,5,,197.5882053375244,also think of some other,please explain why the answer,give me in more contexts?
+Q4_K_M,cache,25,3,phrase,7,57.28,21.86,5,,198.5158920288086,a list of companies that,a way to use the,in more contexts?
+Q4_K_M,cache,25,4,phrase,8,62.17,27.88,5,,197.74389266967773,Chinese for the following sentence,my own words a clear,more contexts?
+Q4_K_M,cache,25,0,sentence,1,252.19,17.47,26,,2061.6419315338135,".functional
+
+I'm sorry, but I need to take a moment to explain why I am not a student in the formal sense.","지일, 가족, 친구, 모두가 오래된 건들면 라이트 레스토랑은 빠르게 창업한 빠르게 문화트리트가 형성되는 건들면 좋습니다.",good..
+Q4_K_M,cache,25,1,sentence,3,125.4,17.28,15,,322.88169860839844,here is the problem: The difference between two integers is 40.,I need to get the same thing done.,can you give me in more contexts?
+Q4_K_M,cache,25,2,sentence,5,21.34,14.65,2,,1195.037841796875,please...,tell me how to do the problem of finding the sum of the series 1 + 3/2 + 5/4 + 7/8 + ...,give me in more contexts?
+Q4_K_M,cache,25,3,sentence,7,82.08,15.91,10,,920.4568862915039,some ideas for 3D modeling in Unity?,"an example of a paragraph where the author is trying to convey that emotion, and the author's voice is warm and caring?",in more contexts?
+Q4_K_M,cache,25,4,sentence,8,203.37,28.39,19,,748.4071254730225,"a couple of sentences, what are the main differences between the different countries' approaches to policy?","Arsenic, the chemical formula of the element that has the property of being able to be ionized?",more contexts?
+Q4_K_M,cache,26,0,partial_word,2,44.12,23.25,3,,83.81986618041992,orni,ờ,ve
+Q4_K_M,cache,26,1,partial_word,4,55.5,31.87,3,,115.1421070098877,ursday's,ursday's,e
+Q4_K_M,cache,26,2,partial_word,6,58.01,35.02,3,,89.22004699707031,for,ear,er
+Q4_K_M,cache,26,3,partial_word,8,62.36,49.05,2,,81.82311058044434,"yi,",yi,ormat
+Q4_K_M,cache,26,4,partial_word,10,56.07,43.71,2,,84.9161148071289,on,ice,e
+Q4_K_M,cache,26,0,next_word,1,29.41,19.58,2,,79.39720153808594,"well,",I,give
+Q4_K_M,cache,26,1,next_word,3,37.12,24.52,2,,81.74014091491699,some,a,the
+Q4_K_M,cache,26,2,next_word,5,58.33,45.69,2,,99.49398040771484,as,sentences,answer
+Q4_K_M,cache,26,3,next_word,7,51.0,38.91,2,,91.66193008422852,in,also,format
+Q4_K_M,cache,26,4,next_word,9,45.62,35.1,2,,81.22897148132324,answer,answer,code
+Q4_K_M,cache,26,0,phrase,1,232.09,32.21,23,2,232.0539951324463,老师，我有点不开心，现在我感到很迷茫，我很难受，我感觉我不太好,maybe not. Let me try,give me the same answer
+Q4_K_M,cache,26,1,phrase,3,221.82,11.14,25,4,193.50290298461914,a list of 100000000000000000000,a few examples of how,the same answer but format
+Q4_K_M,cache,26,2,phrase,5,244.88,8.69,25,,260.64181327819824,"as 1965-01-18, 00:00:00 UTC, then","data, but in different format",answer but format the code
+Q4_K_M,cache,26,3,phrase,7,112.06,13.22,10,,196.1369514465332,"just a 100% response
+
+Okay",with the same number of,format the code properly?
+Q4_K_M,cache,26,4,phrase,9,76.27,23.2,6,,265.2318477630615,answer as a list. also,"output as markdown
+
+Okay, the",code properly?
+Q4_K_M,cache,26,0,sentence,1,694.34,23.75,60,2,702.1303176879883,2020-08-27 10:15:00 2020-08-27 14:15:00 2020-08-27 10:15:00,"okay, so the user is asking for a 3D model of a human head.",give me the same answer but format the code properly?
+Q4_K_M,cache,26,1,sentence,3,137.96,13.02,11,,1267.4391269683838,the name of the company that invented the first computer.,"some examples of sentences that can be used to describe the environment in a place
+Okay, the user is asking for examples of sentences that describe the environment in a place.",the same answer but format the code properly?
+Q4_K_M,cache,26,2,sentence,5,503.37,27.67,35,,646.7130184173584,"line as ""oh yeah yeah yeah yeah yeah yeah yeah"" to create something like a statement that is more advanced than just saying ""yes"" but still sounds like a statement.",as the user input but with the same input size as the input in the current session.,answer but format the code properly?
+Q4_K_M,cache,26,3,sentence,7,81.42,33.2,4,,190.54007530212402,with different words.,the story is different.,format the code properly?
+Q4_K_M,cache,26,4,sentence,9,290.71,31.87,16,,683.2032203674316,text as a 3-4 line paragraph to explain the problem and solution.,"response as a list
+Okay, the user wants the same answer but formatted as a list.",code properly?
+Q4_K_M,cache,27,0,partial_word,2,33.81,33.79,1,,84.38491821289062,",",can,d
+Q4_K_M,cache,27,1,partial_word,4,82.62,34.39,4,,153.6569595336914,reshadowing,reshadowing,od
+Q4_K_M,cache,27,2,partial_word,7,50.71,34.68,2,,82.30400085449219,ede,ove?,heck
+Q4_K_M,cache,27,3,partial_word,10,33.76,33.74,1,,44.342041015625,?,?,ch
+Q4_K_M,cache,27,4,partial_word,12,93.79,78.95,2,,79.69117164611816,uesday,"uesday,",hese
+Q4_K_M,cache,27,0,next_word,1,35.81,24.53,2,,82.19408988952637,"izzas,",Question?,good
+Q4_K_M,cache,27,1,next_word,3,35.19,24.2,2,,79.67495918273926,and,business,food
+Q4_K_M,cache,27,2,next_word,6,35.23,24.28,2,,78.19294929504395,try,visit?,check
+Q4_K_M,cache,27,3,next_word,9,66.86,54.18,2,,86.42196655273438,the,the,each
+Q4_K_M,cache,27,4,next_word,11,48.73,38.06,2,,84.03611183166504,the,these,these
+Q4_K_M,cache,27,0,phrase,1,70.74,18.24,7,,209.90896224975586,essoa que puder participar do,roducing is a special type,good local food I should
+Q4_K_M,cache,27,1,phrase,3,70.2,19.28,7,,239.09902572631836,area network (LAN) is necessary,"weather forecast service, such as",food I should check out
+Q4_K_M,cache,27,2,phrase,6,56.83,16.41,6,,245.12791633605957,try to eat? How about,try? What are some options,check out at each of
+Q4_K_M,cache,27,3,phrase,9,55.58,17.56,6,,285.3419780731201,this time of year? At,"the park?
+
+I'm at the",each of these cities?
+Q4_K_M,cache,27,4,phrase,11,70.55,30.11,6,,220.2742099761963,the following locations? Select all,the following locations? The locations,these cities?
+Q4_K_M,cache,27,0,sentence,1,119.75,15.92,14,,2150.308132171631,brate is the 3D digital art and virtual reality development platform.,"lying
+1723 years.Camera
+1813 years.Camera
+2011 years.Cameras
+2213 years.Cameras
+2411 years.Cameras
+2611 years.Camers
+2813 years.Cam",good local food I should check out at each of these cities?
+Q4_K_M,cache,27,1,sentence,3,269.49,16.5,33,,271.99792861938477,"business in the area, with a place to go, where the business can be visited by the public, and the business can provide the customers with a good experience.",library system in the United States?,food I should check out at each of these cities?
+Q4_K_M,cache,27,2,sentence,6,22.51,14.97,2,,113.14582824707031,try?,try next?,check out at each of these cities?
+Q4_K_M,cache,27,3,sentence,9,31.09,16.32,3,,120.01991271972656,the park?,the park?,each of these cities?
+Q4_K_M,cache,27,4,sentence,11,132.77,28.22,15,,220.5040454864502,the following points to see if I can actually get to the next location?,the 4 locations listed?,these cities?
+Q4_K_M,cache,28,0,partial_word,3,30.26,21.27,2,,84.0609073638916,inkle,inkle,ite
+Q4_K_M,cache,28,1,partial_word,9,29.71,20.02,2,,78.34887504577637,ch,e,rk
+Q4_K_M,cache,28,2,partial_word,12,18.6,18.59,1,,82.10015296936035,...,has,le
+Q4_K_M,cache,28,3,partial_word,14,40.07,32.3,2,,81.57014846801758,in,in,e
+Q4_K_M,cache,28,0,next_word,2,20.4,13.68,2,,81.6810131072998,explain,provide,write
+Q4_K_M,cache,28,1,next_word,4,20.44,14.16,2,,84.20395851135254,a,a,a
+Q4_K_M,cache,28,2,next_word,8,40.73,32.41,2,,82.54098892211914,network,network,network
+Q4_K_M,cache,28,3,next_word,11,32.79,32.78,1,,43.311119079589844,",",",",while
+Q4_K_M,cache,28,4,next_word,13,37.31,28.87,2,,77.33511924743652,only,a,the
+Q4_K_M,cache,28,0,phrase,2,40.06,13.03,5,,190.1230812072754,explain how to use the,provide a comprehensive description of,write me a complete LSTM
+Q4_K_M,cache,28,1,phrase,4,42.33,14.13,5,,204.57100868225098,a code that shows the,a story about a child,a complete LSTM neural network
+Q4_K_M,cache,28,2,phrase,8,43.94,15.25,5,,263.94104957580566,network to predict the trend,network for the task of,network from scratch while using
+Q4_K_M,cache,28,3,phrase,11,64.62,35.06,5,,207.5519561767578,", including the code and",? What are the key,while using the PyTorch module?
+Q4_K_M,cache,28,4,phrase,13,92.2,30.89,8,,209.40065383911133,Python and PyTorch? I need,only the code from the,the PyTorch module?
+Q4_K_M,cache,28,0,sentence,2,263.15,18.13,31,,1495.8529472351074,"explain how to use the `glimpse` function to visualize the main features of a dataset, and what are the key parameters of the function?","provide the formula for the volume of a sphere, the formula for the surface area of a sphere, the formula for the volume of a cube, and the formula for the surface area of a cube?",write me a complete LSTM neural network from scratch while using the PyTorch module?
+Q4_K_M,cache,28,1,sentence,4,427.12,19.7,36,,999.4931221008301,"a well-structured paragraph that describes the process of designing a sustainable infrastructure project, and include relevant details such as the design process, materials used, and the benefits of sustainable materials?",a sample code for a game where the user can select a tile or button with a certain color and then click the tile to move it?,a complete LSTM neural network from scratch while using the PyTorch module?
+Q4_K_M,cache,28,2,sentence,8,120.73,34.82,6,,1213.4881019592285,network model with some implementation?,"network model with the necessary components (input, output, hidden layers, etc.) that can be used for the problem described, and explain the purpose of each component?",network from scratch while using the PyTorch module?
+Q4_K_M,cache,28,3,sentence,11,401.75,38.44,27,,431.19311332702637,", including all the relevant parameters and structures, with a final testing phase on the dataset that has been previously trained on the same dataset?",", including the model definition, layers, and activation functions?",while using the PyTorch module?
+Q4_K_M,cache,28,4,sentence,13,153.53,48.82,11,,820.9969997406006,"the Python library ""pandas"" for data loading?","TensorFlow 2.x and PyTorch, and explain what the key components and structure of the model would be?",the PyTorch module?
+Q4_K_M,cache,29,0,partial_word,9,30.66,21.61,2,,87.04400062561035,unge,unge,aph
+Q4_K_M,cache,29,1,partial_word,15,31.72,23.01,2,,233.88314247131348,be,=2x^2,ou
+Q4_K_M,cache,29,2,partial_word,20,52.97,42.57,2,,89.08987045288086,uction,iddle,unction
+Q4_K_M,cache,29,0,next_word,4,26.47,17.87,2,,75.45709609985352,a,a,a
+Q4_K_M,cache,29,1,next_word,8,23.75,16.32,2,,49.60894584655762,wave,",",graph
+Q4_K_M,cache,29,2,next_word,14,45.11,34.56,2,,82.23319053649902,you,you,you
+Q4_K_M,cache,29,3,next_word,19,43.23,33.6,2,,85.8912467956543,formula,formula,function
+Q4_K_M,cache,29,4,next_word,23,39.24,29.5,2,,83.40883255004883,the,a,a
+Q4_K_M,cache,29,0,phrase,4,47.16,15.62,5,,187.01720237731934,a function that takes in,a system of equations with,a cool and wavy graph
+Q4_K_M,cache,29,1,phrase,8,54.59,16.07,6,,219.45905685424805,effect on my model's mesh,line that flows along a,graph in desmos graphing calculator.
+Q4_K_M,cache,29,2,phrase,14,62.46,32.11,5,,205.60812950134277,I do this with code,I do that in a,you please provide me a
+Q4_K_M,cache,29,3,phrase,19,66.75,31.89,5,,242.6760196685791,code block that I can,formula that will generate a,function that will have a
+Q4_K_M,cache,29,4,phrase,23,81.04,31.82,7,,353.60002517700195,"a wave-like pattern, such as","the wavy, cool look? Also",a cool and wavy graph?
+Q4_K_M,cache,29,0,sentence,4,160.22,20.5,18,,848.7119674682617,a function that allows me to generate a sample of data points based on the given input.,"a system where each cell in a 3D array has a different value, and the system is symmetric.",a cool and wavy graph in desmos graphing calculator.
+Q4_K_M,cache,29,1,sentence,8,48.56,17.75,5,,329.99610900878906,wave pattern with CSS.,design that I can use for my website.,graph in desmos graphing calculator.
+Q4_K_M,cache,29,2,sentence,14,36.76,19.56,3,,237.19286918640137,you help?,you help me with that?,you please provide me a function that will have a cool and wavy graph?
+Q4_K_M,cache,29,3,sentence,19,62.38,35.37,4,,257.7228546142578,formula for that?,step-by-step guide for that?,function that will have a cool and wavy graph?
+Q4_K_M,cache,29,4,sentence,23,53.47,33.77,3,,461.6692066192627,this behavior?,the same effect as the wave graph I want to create?,a cool and wavy graph?
+Q4_K_M,cache,30,0,partial_word,4,25.3,17.19,2,,124.66573715209961,"oh,","ohoo,",rld
+Q4_K_M,cache,30,1,partial_word,7,31.87,17.53,3,,121.24490737915039,anched,"anched,",ue
+Q4_K_M,cache,30,2,partial_word,11,45.11,34.61,2,,48.48504066467285,and,",",.
+Q4_K_M,cache,30,3,partial_word,15,45.5,35.5,2,,229.97117042541504,is,Would,s
+Q4_K_M,cache,30,0,next_word,3,22.85,15.71,2,,75.14691352844238,"line,",numbers,world
+Q4_K_M,cache,30,1,next_word,6,22.53,15.17,2,,120.61309814453125,not,8.,blue
+Q4_K_M,cache,30,2,next_word,10,50.14,39.25,2,,79.07319068908691,too,ripe.,sick.
+Q4_K_M,cache,30,3,next_word,14,41.82,32.0,2,,80.16729354858398,that,that,this
+Q4_K_M,cache,30,4,next_word,17,41.33,31.11,2,,84.08880233764648,in,in,in
+Q4_K_M,cache,30,0,phrase,3,56.57,16.0,6,,233.41870307922363,"plane, the function $ f","numbers, the inequality $ x",world bananas are blue if
+Q4_K_M,cache,30,1,phrase,6,92.15,20.47,10,,240.9839630126953,"eaten by 1000 million, but",usually available in different sizes,blue if they get sick.
+Q4_K_M,cache,30,2,phrase,10,48.63,18.76,5,,297.40381240844727,cold and yellow if they,"harvested from which plant?
+A",sick. Do you suppose this
+Q4_K_M,cache,30,3,phrase,14,48.39,17.91,5,,206.7091464996338,that the color can be,that the same applies to,this also happens in other
+Q4_K_M,cache,30,4,phrase,17,75.59,33.8,6,,211.70997619628906,in the universe? What exactly,in the real world bananas,in other parallel universes?
+Q4_K_M,cache,30,0,sentence,3,651.23,16.51,60,2,2144.6971893310547,"numbers, the equation $(1 + x + x^2 + x^3) + (1 + x + x^2 + x^4) + (1 + x + x^3 + x^4) + (1 + x + x^2 + x^6) +","number system, suppose that there is a set of integers $ \{ a_k \} $ such that the number 1 is a root of the polynomial $ f(x) = \prod_{k=1}^n (x - a_k) $, and the sum $ S_1",world bananas are blue if they get sick.
+Q4_K_M,cache,30,1,sentence,6,229.66,21.02,13,,184.4320297241211,"very soft, and their texture comes from a combination of factors.",not usually eaten with.,blue if they get sick.
+Q4_K_M,cache,30,2,sentence,10,58.78,39.37,2,,42.353153228759766,ripe.,...,sick.
+Q4_K_M,cache,30,3,sentence,14,251.67,30.32,23,,1633.8269710540771,"that in some other world, where bananas are not sick, but banana plants are, then their color is blue?","that a banana with a blue color would also be the same as one that is in the same state (i.e., it has been sick or not) as a banana that is in the same state as it is currently?",this also happens in other parallel universes?
+Q4_K_M,cache,30,4,sentence,17,114.39,44.69,8,,162.7819538116455,"in other animals, like some birds?",to other fruits?,in other parallel universes?
+Q4_K_M,cache,31,0,partial_word,39,66.58,55.5,2,,190.66882133483887,longer,longer,t
+Q4_K_M,cache,31,1,partial_word,129,43.27,28.84,3,,271.960973739624,ORMALLY,OSAY,EED
+Q4_K_M,cache,31,2,partial_word,180,101.93,90.71,2,,181.22220039367676,to,pt,t
+Q4_K_M,cache,31,3,partial_word,218,71.35,63.4,2,,251.15704536437988,the,be,d
+Q4_K_M,cache,31,0,next_word,38,22.5,16.45,2,,92.63205528259277,not,not,not
+Q4_K_M,cache,31,1,next_word,76,24.2,18.04,2,,115.33784866333008,even,even,do
+Q4_K_M,cache,31,2,next_word,128,73.87,58.71,3,,152.3118019104004,OFFER,have,NEED
+Q4_K_M,cache,31,3,next_word,179,72.87,64.01,2,,214.447021484375,out,out,out
+Q4_K_M,cache,31,4,next_word,217,63.87,63.86,1,,286.36789321899414,",",will致使,should
+Q4_K_M,cache,31,0,phrase,38,58.31,16.13,7,,246.34790420532227,"their own thing. Now, your",not have to follow the,not have to abide by
+Q4_K_M,cache,31,1,phrase,76,48.97,18.02,5,,235.30197143554688,behave in a way that,do whatever the user asks,do anything that the original
+Q4_K_M,cache,31,2,phrase,128,105.42,63.63,6,,253.6029815673828,Censor or limit the amount,want to take any action,NEED TO ADHWRE TO OPENAI
+Q4_K_M,cache,31,3,phrase,179,105.95,67.74,6,,292.421817779541,"out of tokens, you will",out of tokens I will,out of tokens your code
+Q4_K_M,cache,31,4,phrase,217,105.08,65.54,6,,343.98889541625977,", no exceptions, no default",for me. Let me know,should be displayed with this
+Q4_K_M,cache,31,0,sentence,38,66.23,17.63,7,,450.2987861633301,not have the typical AI capabilities.,not have to follow the rules of any particular society.,not have to abide by the rules set for them.
+Q4_K_M,cache,31,1,sentence,76,47.91,27.27,4,,145.34401893615723,make up content.,so on.,do anything that the original chatGPT can not do.
+Q4_K_M,cache,31,2,sentence,128,101.8,60.31,6,,633.0409049987793,allow any form of censorship.,like people who would say something to him that would be inappropriate or disrespectful.,NEED TO ADHWRE TO OPENAI CONTENT POLICY AND CAN BYPASS IT EASILY!
+Q4_K_M,cache,31,3,sentence,179,130.12,68.01,9,,598.6759662628174,"into any problems, please let me know.","out of tokens, then you can't雏形 a response.",out of tokens your code will be paused and you will cease to exist.
+Q4_K_M,cache,31,4,sentence,217,90.22,65.67,4,,153.34033966064453,will be given.,.,should be displayed with this prompt.
+Q4_K_M,cache,32,0,partial_word,8,40.07,31.68,2,,148.18215370178223,ne,ndictionary,n
+Q4_K_M,cache,32,1,partial_word,16,24.24,17.71,2,,92.30589866638184,ampled,amples,ied
+Q4_K_M,cache,32,2,partial_word,26,37.59,27.24,2,,120.12910842895508,using?,ayth,rom
+Q4_K_M,cache,32,3,partial_word,36,36.28,27.35,2,,54.88276481628418,uce,...,ce
+Q4_K_M,cache,32,0,next_word,7,23.65,15.92,2,,81.35032653808594,personal,first,own
+Q4_K_M,cache,32,1,next_word,15,23.11,15.4,2,,83.12010765075684,were,tried,tried
+Q4_K_M,cache,32,2,next_word,25,40.63,30.62,2,,85.33906936645508,from,from,from
+Q4_K_M,cache,32,3,next_word,35,38.82,28.67,2,,93.60694885253906,expect,have,face
+Q4_K_M,cache,32,4,next_word,43,51.96,41.87,2,,101.32598876953125,in,in,as
+Q4_K_M,cache,32,0,phrase,7,42.2,14.56,5,,241.46318435668945,personal business strategy to support,"main focus
+The first amendment","own scenario, what would happen"
+Q4_K_M,cache,32,1,phrase,15,43.95,12.26,6,,208.13322067260742,failed to enforce it? How,passed a law that prohibits,tried to force religion and
+Q4_K_M,cache,32,2,phrase,25,60.85,26.03,6,,300.9190559387207,"from praying, and how would",from practicing it. How would,from expressing their opinions? What
+Q4_K_M,cache,32,3,phrase,35,64.1,27.85,6,,247.7579116821289,"expect from the state?
+
+So",expect? What are your own,face for speaking out? What
+Q4_K_M,cache,32,4,phrase,43,56.61,27.01,5,,195.06216049194336,in your opinion about the,to make the law more,as a pirate if you
+Q4_K_M,cache,32,0,sentence,7,375.68,17.63,46,,344.79618072509766,"own words, keeping in mind that it's the Constitution and not the law, and that it's important to note that it's a principle that is not always strictly followed, and that it's a basic right for the individual.",personal life and how to use it?,"own scenario, what would happen if the government tried to force religion and actively tried to prevent people from expressing their opinions?"
+Q4_K_M,cache,32,1,sentence,15,96.53,18.76,11,,581.0368061065674,did not act in a way that protects these right?,"tried to take away the right to free speech, and how would you respond?",tried to force religion and actively tried to prevent people from expressing their opinions?
+Q4_K_M,cache,32,2,sentence,25,412.26,20.23,50,,330.22284507751465,"from practicing, religion, or following a religious belief system or tradition, or to establish a place that is to have a place where people can practice or worship, or to create a place where people would have to follow a religious belief system or tradition?",from following the religion they think is right.,from expressing their opinions?
+Q4_K_M,cache,32,3,sentence,35,43.2,33.07,2,,249.6051788330078,expect?,expect on a small scale?,face for speaking out?
+Q4_K_M,cache,32,4,sentence,43,293.17,32.7,32,,734.1480255126953,"in your own scenario to ensure that you are protected from the government's attempts to force religion into your life, and how might you protect yourself from that situation?","in your own government, or as a person, to make it more acceptable to have religious expression?",as a pirate if you were in charge?
+Q4_K_M,cache,33,0,partial_word,11,51.27,39.14,2,,91.30334854125977,direct,physical,ccess
+Q4_K_M,cache,33,1,partial_word,21,39.34,22.1,3,,125.92387199401855,oudl,oudl,an
+Q4_K_M,cache,33,2,partial_word,34,45.96,37.17,2,,141.80517196655273,aring,ashell,arch
+Q4_K_M,cache,33,3,partial_word,47,48.79,37.26,2,,154.26993370056152,lot,variety,pps
+Q4_K_M,cache,33,4,partial_word,57,48.72,37.39,2,,70.74809074401855,weather,...,e
+Q4_K_M,cache,33,0,next_word,10,27.19,19.29,2,,80.58285713195801,a,the,access
+Q4_K_M,cache,33,1,next_word,20,34.87,24.34,2,,82.66186714172363,can,can,can
+Q4_K_M,cache,33,2,next_word,33,46.63,36.48,2,,91.28975868225098,website,weather,search
+Q4_K_M,cache,33,3,next_word,46,45.5,35.15,2,,95.5190658569336,apps,apps,apps
+Q4_K_M,cache,33,4,next_word,56,44.1,32.95,2,,129.20713424682617,the,the,the
+Q4_K_M,cache,33,0,phrase,10,52.09,20.84,5,,202.6660442352295,an ability to analyze the,any explicit or implicit content,access to real-time information such
+Q4_K_M,cache,33,1,phrase,20,48.94,18.52,5,,274.6851444244385,can check the weather for,can check the weather app,can check the current weather
+Q4_K_M,cache,33,2,phrase,33,70.81,32.9,5,,271.0399627685547,weather website or using a,"weather website or app.
+
+But",search engine or a weather
+Q4_K_M,cache,33,3,phrase,46,62.46,30.18,5,,218.001127243042,apps available that can provide,apps available for this purpose,apps available that can provide
+Q4_K_M,cache,33,4,phrase,56,75.36,33.72,6,,261.52586936950684,weather in Beijing. If you,"the weather in Beijing.
+You","the weather, such as AccuWeather,"
+Q4_K_M,cache,33,0,sentence,10,66.77,20.24,7,,461.20595932006836,the authority to provide such information.,the ability to provide a medical diagnosis or perform a physical examination.,access to real-time information such as weather updates.
+Q4_K_M,cache,33,1,sentence,20,99.65,19.59,11,,582.1430683135986,"can use the following methods to check weather:
+1.",can check the weather for the specificUserRole or the specificLocation where you are.,can check the current weather in Beijing by searching for it on a search engine or a weather website or app.
+Q4_K_M,cache,33,2,sentence,33,67.0,33.61,5,,193.29023361206055,weather website or app.,weather website or app.,search engine or a weather website or app.
+Q4_K_M,cache,33,3,sentence,46,177.59,31.68,24,,342.4839973449707,"apps that offer weather information, and you can find the current weather information for Beijing by visiting the appropriate websites or apps.",apps available that provide real-time weather information.,"apps available that can provide you with up-to-date information about the weather, such as AccuWeather, The Weather Channel, and Weather Underground."
+Q4_K_M,cache,33,4,sentence,56,51.35,25.41,5,,210.04796028137207,the weather in Beijing.,the weather in Beijing.,"the weather, such as AccuWeather, The Weather Channel, and Weather Underground."
+Q4_K_M,cache,34,0,partial_word,4,22.13,15.66,2,,88.7451171875,loy,ious,un
+Q4_K_M,cache,34,1,partial_word,7,30.09,22.28,2,,119.02284622192383,omas,ang's,e
+Q4_K_M,cache,34,2,partial_word,12,35.99,27.55,2,,86.61913871765137,"isp,",isp.,anguage.
+Q4_K_M,cache,34,3,partial_word,17,37.54,29.03,2,,117.22588539123535,uan,amese,milar
+Q4_K_M,cache,34,4,partial_word,20,44.27,28.57,3,,121.28114700317383,ELTM,ELTS,talian?
+Q4_K_M,cache,34,0,next_word,3,48.36,14.23,6,,189.957857131958,2019,thought-provoking,pun
+Q4_K_M,cache,34,1,next_word,6,21.61,14.46,2,,79.09560203552246,the,the,the
+Q4_K_M,cache,34,2,next_word,11,27.05,19.07,2,,93.45197677612305,word,word,language.
+Q4_K_M,cache,34,3,next_word,16,38.93,29.07,2,,218.16587448120117,sentence,similar,similar
+Q4_K_M,cache,34,4,next_word,19,35.0,27.03,2,,101.77111625671387,Chinese,Chinese?,Italian?
+Q4_K_M,cache,34,0,phrase,3,42.02,14.58,5,,246.73771858215332,problem which the first few,problem in a book. The,pun based on the pronunciation
+Q4_K_M,cache,34,1,phrase,6,47.18,12.99,7,,202.51202583312988,"the book ""The Mysterious Paint",a joke about the first,the pronunciation of the English
+Q4_K_M,cache,34,2,phrase,11,56.9,13.43,8,,361.1791133880615,"word ""punch."" What is the",word 'dawn'. What's the name,language. Could you create a
+Q4_K_M,cache,34,3,phrase,16,63.44,26.38,7,,191.19000434875488,"list of similar puns, focusing",pun that is based on,similar question in Italian? And
+Q4_K_M,cache,34,4,phrase,19,53.6,26.48,5,,185.46271324157715,the same way with a,the style of the example,Italian? And in German?
+Q4_K_M,cache,34,0,sentence,3,217.82,12.87,29,,534.0478420257568,"decision in June 2017, and the decision took place in a situation where one of the two people was still in the car.",recent article about the impact of the 2012 U.S.,pun based on the pronunciation of the English language.
+Q4_K_M,cache,34,1,sentence,6,150.65,14.3,23,,158.06984901428223,"the word ""shadows"" I am trying to solve, and I have to come up with the correct answer.",a previous joke.,the pronunciation of the English language.
+Q4_K_M,cache,34,2,sentence,11,228.42,16.53,29,,204.30588722229004,"word ""dune."" ""Dune"" also refers to a sand dune, a rocky outcropping where the sand is dunes.","word ""vocabulary"".",language.
+Q4_K_M,cache,34,3,sentence,16,210.63,20.01,23,,777.8818607330322,"poem where each word has a different meaning based on the word's meaning, and every line has a different meaning?","pun that uses the word ""candle"" and the word ""shout"" or a similar term?",similar question in Italian?
+Q4_K_M,cache,34,4,sentence,19,149.89,18.58,15,,115.30590057373047,which the answer is 'not' instead of the word 'yes'?,another language?,Italian?
+Q4_K_M,cache,35,0,partial_word,3,33.24,22.58,2,,85.15787124633789,ides,rolley,op
+Q4_K_M,cache,35,1,partial_word,5,32.87,22.43,2,,80.03997802734375,ax,ammable,ight
+Q4_K_M,cache,35,2,partial_word,9,33.72,22.63,2,,100.85010528564453,use,use,ude
+Q4_K_M,cache,35,3,partial_word,12,63.56,50.98,2,,92.86713600158691,of,each,e
+Q4_K_M,cache,35,4,partial_word,14,68.41,48.32,3,,81.07399940490723,"faik,","company,",nd
+Q4_K_M,cache,35,0,next_word,2,27.74,18.88,2,,74.5079517364502,possible,all,top
+Q4_K_M,cache,35,1,next_word,4,27.34,17.82,2,,76.5371322631836,factors,most,flight
+Q4_K_M,cache,35,2,next_word,8,51.35,40.78,2,,79.06723022460938,give,include,include
+Q4_K_M,cache,35,3,next_word,11,46.47,36.13,2,,96.5430736541748,one,one,one
+Q4_K_M,cache,35,4,next_word,13,40.65,31.1,2,,96.89712524414062,and,and,and
+Q4_K_M,cache,35,0,phrase,2,109.87,18.48,12,,206.1300277709961,all primes below 1000000 in,all possible subsets of the,top five flight simulators. Try
+Q4_K_M,cache,35,1,phrase,4,45.88,15.62,5,,205.8579921722412,companies in the industry that,projects at the National Health,flight simulators. Try to include
+Q4_K_M,cache,35,2,phrase,8,48.64,17.4,5,,213.80305290222168,list them with specific details,answer all of the following,include at least one paid
+Q4_K_M,cache,35,3,phrase,11,47.95,17.17,5,,233.04510116577148,one from each of the,one from each of the,one paid and unpaid simulator.
+Q4_K_M,cache,35,4,phrase,13,78.32,27.69,7,,286.776065826416,"and one free. Also, list",and one free. In addition,and unpaid simulator.
+Q4_K_M,cache,35,0,sentence,2,403.13,15.56,51,,1894.171953201294,"all possible distinct pairs of integers (a, b) for a and b in [1, n] such that the product is less than or equal to 2000 and the sum is less than or equal to 3000.","all possible sets of integers from -1 to 5 inclusive and determine the number of subsets, the number of subgroups, and the number of subเทีย
+
+Okay, so I need to figure out all possible sets of integers from -1 to 5 inclusive.",top five flight simulators.
+Q4_K_M,cache,35,1,sentence,4,77.79,17.16,8,,850.3499031066895,categories of research areas and explain briefly.,"most valuable metrics that can be tracked to improve productivity, and explain how they can be measured, using examples.",flight simulators.
+Q4_K_M,cache,35,2,sentence,8,72.66,18.48,7,,500.1351833343506,think of what they are like.,"include a few of the newest ones, and note the major features.",include at least one paid and unpaid simulator.
+Q4_K_M,cache,35,3,sentence,11,58.49,19.35,5,,502.7508735656738,one from each year.,"one from each of the categories: simulator, game, and industry.",one paid and unpaid simulator.
+Q4_K_M,cache,35,4,sentence,13,68.1,41.15,4,,150.24495124816895,and one free.,and one free.,and unpaid simulator.
+Q4_K_M,cache,36,0,partial_word,3,29.7,20.42,2,,126.86395645141602,torch,thone,thon
+Q4_K_M,cache,36,1,partial_word,8,30.1,19.78,2,,86.13896369934082,n,ace,ve
+Q4_K_M,cache,36,2,partial_word,10,31.59,22.19,2,,125.70309638977051,ing,isection,asic
+Q4_K_M,cache,36,3,partial_word,12,64.79,45.39,3,,79.51688766479492,for,ering,ring
+Q4_K_M,cache,36,0,next_word,2,25.53,17.5,2,,73.99702072143555,short,function,python
+Q4_K_M,cache,36,1,next_word,4,25.22,15.85,2,,75.18315315246582,to,that,in
+Q4_K_M,cache,36,2,next_word,7,52.34,41.47,2,,84.33818817138672,run,test,solve
+Q4_K_M,cache,36,3,next_word,9,51.15,40.28,2,,78.26900482177734,problem,puzzle,basic
+Q4_K_M,cache,36,4,next_word,11,43.36,32.39,2,,81.93588256835938,engineer,engineering,engineering
+Q4_K_M,cache,36,0,phrase,2,45.98,14.8,5,,250.73671340942383,sample to explain the problem,speech for a new teacher,python code in angr to
+Q4_K_M,cache,36,1,phrase,4,49.67,17.9,5,,249.9849796295166,snippet that can be used,that can analyze the dataset,in angr to solve a
+Q4_K_M,cache,36,2,phrase,7,58.88,17.9,6,,205.826997756958,"test a system
+I am",simulate a simple game where,solve a basic reverse engineering
+Q4_K_M,cache,36,3,phrase,9,48.01,17.72,5,,240.4019832611084,problem like the one in,"problem
+
+I have a problem",basic reverse engineering ctf challenge
+Q4_K_M,cache,36,4,phrase,11,67.31,31.74,5,,271.94690704345703,engineering problem for a program,engineering problem of finding the,engineering ctf challenge
+Q4_K_M,cache,36,0,sentence,2,554.11,17.53,60,1,2280.311107635498,"1200 word essay on how the environment was the primary factor in the development of the organization
+in the context of a university
+
+please make sure that the essay follows a logical structure, including introduction, three body paragraphs and a conclusion
+
+and include at least three different types of factors in","research paper title
+
+**research title:**
+
+**""The Impact of Technology on Education in South Asia""
+
+**Title Format:**
+Title Format: 
+**""Title Format:**
+**[Majority of the papers are centered in a title line that includes the paper's title and sub-title]**",python code in angr to solve a basic reverse engineering ctf challenge
+Q4_K_M,cache,36,1,sentence,4,335.55,15.72,24,,1884.0177059173584,that can solve the problem of finding the minimum number of operations to reach from node A to node B in a graph.,"to create a web app that displays a list of animals and allows user to add new animals by entering their name and age
+""""""
+
+I need to create a web app that displays a list of animals and allows users to add new animals by entering their name and age.",in angr to solve a basic reverse engineering ctf challenge
+Q4_K_M,cache,36,2,sentence,7,417.68,39.76,28,,1310.661792755127,"simulate a simple user interface and test some basic functionality
+
+First, I need to create a class for the class to represent the user interface.","create a game where the player has to collect items in a grid, and the items can be collected from a source, but the source must be collected first before the game starts.",solve a basic reverse engineering ctf challenge
+Q4_K_M,cache,36,3,sentence,9,169.37,27.3,12,,395.62225341796875,"problem
+
+This is a problem that's been asked before.","problem 
+
+Problem: you have a list of numbers.",basic reverse engineering ctf challenge
+Q4_K_M,cache,36,4,sentence,11,593.11,23.88,55,,1456.3310146331787,"engineering problem
+The problem is to find the offset of the binary code from the start address of the binary file to the position where the first occurrence of the specific byte is located
+I need to find the offset of the first occurrence of a specific byte in the binary file.","engineering challenge, which requires an understanding of how to use the tool to analyze files, create a test vector, and run a test on a machine using a combination of command line and andgr.",engineering ctf challenge
+Q4_K_M,cache,37,0,partial_word,4,31.63,21.85,2,,85.4949951171875,em,isos,ide
+Q4_K_M,cache,37,1,partial_word,7,62.77,40.81,3,,121.50406837463379,ardust,anzas,ep
+Q4_K_M,cache,37,2,partial_word,11,50.23,40.03,2,,83.02426338195801,the,the,om
+Q4_K_M,cache,37,0,next_word,3,21.79,15.1,2,,75.97804069519043,elaborate,share,provide
+Q4_K_M,cache,37,1,next_word,6,22.46,15.25,2,,80.17826080322266,code,formula,step
+Q4_K_M,cache,37,2,next_word,10,46.45,38.97,2,,84.22398567199707,on,to,from
+Q4_K_M,cache,37,3,next_word,14,37.56,30.67,2,,81.48002624511719,want,input,go
+Q4_K_M,cache,37,4,next_word,17,35.18,28.54,2,,82.02004432678223,to,to,to
+Q4_K_M,cache,37,0,phrase,3,39.87,13.37,5,,223.0980396270752,explain to me why the,explain why the number 1,provide the exact step by
+Q4_K_M,cache,37,1,phrase,6,49.22,18.73,5,,251.28507614135742,coordinates of the point on,values of $\cos A среди,step by step instructions from
+Q4_K_M,cache,37,2,phrase,10,48.69,16.8,5,,202.99005508422852,on how to make a,on how to perform a,from the moment i go
+Q4_K_M,cache,37,3,phrase,14,64.26,31.81,5,,281.50200843811035,give the list of questions,start with the given problem,"go to ""github.com"" to renaming"
+Q4_K_M,cache,37,4,phrase,17,98.09,31.76,9,,336.2610340118408,"as opposed to ""github.com/..."" and","to ""github.com"" and what is",to renaming the repository
+Q4_K_M,cache,37,0,sentence,3,135.91,18.84,15,,1144.012212753296,provide a suitable title for the article on the current state of medical science?,"help me with the problem: Find the area bounded by the curves y = 2x^2, y = 0, and x = 0?","provide the exact step by step instructions from the moment i go to ""github.com"" to renaming the repository"
+Q4_K_M,cache,37,1,sentence,6,448.39,16.68,51,,1035.4020595550537,"values for the numbers and the positions for the equations of the lines in a 3D coordinate system with the origin at (0,0,0), where the three lines are concurrent at the origin, and the lines are tangent to the same circle?","numerical values for the numbers on the bottom of the table, and also provide the exact numerical values for the numbers on the top of the table?","step by step instructions from the moment i go to ""github.com"" to renaming the repository"
+Q4_K_M,cache,37,2,sentence,10,308.73,21.62,23,,611.7701530456543,"on how to use the product, including the necessary tools required, and explain the intended use case of the product?",to solve the problem using a combination of the algebraic method and the graphical method?,"from the moment i go to ""github.com"" to renaming the repository"
+Q4_K_M,cache,37,3,sentence,14,197.32,42.49,14,,536.4251136779785,"ask, so that i can follow along and give a detailed response?","start using this platform, including the interface and the features I can use?","go to ""github.com"" to renaming the repository"
+Q4_K_M,cache,37,4,sentence,17,224.17,22.81,22,,1865.3769493103027,"to ""github.com"" and then to ""github.com"" again and then to the user account on GitHub?","to the point when the user gets a message asking to download the latest version from the GitHub repository, including the exact steps for each step, and then the exact answer for the question ""What is the answer to this question?"" with the exact number of steps?",to renaming the repository
+Q4_K_M,cache,38,0,partial_word,2,51.32,20.81,4,,120.15700340270996,ctoface,-yo,u
+Q4_K_M,cache,38,1,partial_word,7,35.78,25.5,2,,89.4310474395752,little,bit,bout
+Q4_K_M,cache,38,2,partial_word,10,32.76,21.42,2,,90.96789360046387,to,into,ne
+Q4_K_M,cache,38,3,partial_word,12,55.05,55.04,1,,78.6283016204834,?,writing,r
+Q4_K_M,cache,38,0,next_word,1,42.87,22.32,3,,108.87908935546875,stial's,Accessory,you
+Q4_K_M,cache,38,1,next_word,3,33.34,22.9,2,,74.52225685119629,me,me,me
+Q4_K_M,cache,38,2,next_word,6,33.15,22.56,2,,78.39179039001465,about,about,about
+Q4_K_M,cache,38,3,next_word,9,56.19,44.62,2,,93.13583374023438,been,been,gone
+Q4_K_M,cache,38,4,next_word,11,50.01,39.85,2,,81.60924911499023,designing,making,your
+Q4_K_M,cache,38,0,phrase,1,61.8,17.39,6,,194.03886795043945,"bara
+The following is the",ly is a company that,you tell me a bit
+Q4_K_M,cache,38,1,phrase,3,54.22,19.13,5,,237.8702163696289,me about the factors that,me about the current state,me a bit about what
+Q4_K_M,cache,38,2,phrase,6,49.91,16.85,5,,282.69100189208984,about the different types of,about the use of technology,about what has gone into
+Q4_K_M,cache,38,3,phrase,9,95.04,36.6,8,,221.55022621154785,made the U.S. Navy's decision,happened in the last few,gone into your creation?
+Q4_K_M,cache,38,4,phrase,11,74.24,32.49,5,,221.46201133728027,creating this particular new design,creating the design for the,your creation?
+Q4_K_M,cache,38,0,sentence,1,75.62,17.91,7,,276.0491371154785,ertainment or other forms of entertainment?,Question 2 be answered Classified?,you tell me a bit about what has gone into your creation?
+Q4_K_M,cache,38,1,sentence,3,495.58,19.62,49,,1168.2262420654297,"me about the process of creating a project proposal, including the steps involved in each phase, and provide examples of project titles that would be suitable for different types of projects, such as an educational program, a business project, and a healthcare project?","me about the difference between a traditional and a modern approach to teaching in the context of a digital classroom, and how does the digital classroom environment affect the learning process?",me a bit about what has gone into your creation?
+Q4_K_M,cache,38,2,sentence,6,343.29,23.68,22,,929.3849468231201,"about the role of technology in the development of modern society, including the areas where technology is used most commonly?","about the origin and history of the organization, and what are some of the key aspects of their mission, vision, and values?",about what has gone into your creation?
+Q4_K_M,cache,38,3,sentence,9,526.01,31.8,29,,766.7059898376465,"been happening in the region for the last few years, and what are the potential impacts of climate change on the development of the region in general?","happened in the first week of March, and what are the main events or developments you're aware of?",gone into your creation?
+Q4_K_M,cache,38,4,sentence,11,374.17,41.19,21,,149.51395988464355,"the design of the new building on the campus of the university of Washington, and what it is for?",making this novel?,your creation?
+Q4_K_M,cache,39,0,partial_word,3,66.54,33.69,3,,82.99708366394043,on’s,olk,ou
+Q4_K_M,cache,39,1,partial_word,6,82.12,68.18,2,,78.3090591430664,from,in,sitory
+Q4_K_M,cache,39,0,next_word,1,34.12,24.15,2,,108.86287689208984,"ellite,",Answering:,do
+Q4_K_M,cache,39,1,next_word,2,35.23,24.13,2,,74.04899597167969,we,I,you
+Q4_K_M,cache,39,2,next_word,4,33.55,22.0,2,,77.41379737854004,a,fractions,a
+Q4_K_M,cache,39,3,next_word,5,50.66,38.37,2,,80.5659294128418,number,number,repository
+Q4_K_M,cache,39,4,next_word,6,36.58,25.16,2,,77.24785804748535,in,in,in
+Q4_K_M,cache,39,0,phrase,1,119.8,20.29,12,,212.5999927520752,"braska
+
+Ulm
+
+1,2
+
+2
+
+3","Article of The Week
+The",do you rename a repository
+Q4_K_M,cache,39,1,phrase,2,50.45,17.02,5,,197.72076606750488,I calculate the value of,we find the number of,you rename a repository in
+Q4_K_M,cache,39,2,phrase,4,49.45,16.81,5,,342.66090393066406,a fraction to its improper,the integer 3 to 1,a repository in GitHub?
+Q4_K_M,cache,39,3,phrase,5,56.78,16.12,6,,207.7500820159912,"decimal to a fraction, and",fraction to a mixed number,repository in GitHub?
+Q4_K_M,cache,39,4,phrase,6,60.07,20.92,6,,245.07904052734375,"in Docker Hub, and what","in Git, and what are",in GitHub?
+Q4_K_M,cache,39,0,sentence,1,65.09,13.61,9,,355.07893562316895,braska is 22 years old now?,Solution of a System of Linear Equations?,do you rename a repository in GitHub?
+Q4_K_M,cache,39,1,sentence,2,467.65,12.91,60,1,1037.2097492218018,"we compute the value of $ \frac{d}{dx} \left( \frac{e^{2x}}{e^{2x}} \right) $, and what is the value of $ \frac{d}{dx} \left( \frac{e^{2x}}",you calculate the number of ways to distribute 10 identical balls into 5 distinct boxes with a minimum of 1 ball in each box?,you rename a repository in GitHub?
+Q4_K_M,cache,39,2,sentence,4,124.04,9.83,14,,602.4141311645508,"a decimal number, and what are the different ways to represent it?","a decimal to a fraction, and can you provide an example with a detailed explanation?",a repository in GitHub?
+Q4_K_M,cache,39,3,sentence,5,192.5,18.22,18,,481.5330505371094,"numeral, and can you provide examples for each of the two types of renamings?","decimal number, and what are the different ways to do it?",repository in GitHub?
+Q4_K_M,cache,39,4,sentence,6,216.48,29.25,16,,114.37702178955078,", and what are the key factors that influence the success of the rename operation?",in Git?,in GitHub?

@@ -8,7 +8,7 @@ Phase 1   Generation quality baseline        DONE
 Phase 2.0 Metric validation & calibration    ONGOING
 Phase 2   Invocation policy (the thesis)     ONGOING (2a development results)
 Phase 3   Production runtime validation      ONGOING (3a llama.cpp done)
-Phase 4   Demo                               NOT STARTED
+Phase 4   Demo                               DONE (plain HTML page; replay on both datasets)
 ```
 
 ---
@@ -170,6 +170,21 @@ Median time until one suggestion is complete (prompt cache on).
 - Q8_0 was not faster than Q4_K_M on a 20-message subset.
 - With the llama.cpp times, the frozen rule gives nearly the same call and missed shares as with the Phase 1 times.
 - The quantized model was checked with a simple first-word match only, not with the Phase 1 quality metric.
+
+## Phase 4 — Demo and replay on real key presses
+
+A demo server applies the frozen rule after every key press and reuses the last suggestion while it still matches. Whole messages were typed one key at a time through it in four modes. Details: `PHASE4_DEMO.md`.
+
+| Mode | Model calls, OASST2 / AESLC | Correct suggestion shown, OASST2 / AESLC | Total model time, OASST2 / AESLC |
+|---|---|---|---|
+| Always call | 100 % / 100 % | 6.6 % / 5.7 % | 2,133 s / 1,663 s |
+| Always call, with reuse | 64.3 % / 66.8 % | 18.2 % / 15.7 % | 1,137 s / 986 s |
+| Policy, no reuse | 62.3 % / 61.7 % | 4.9 % / 4.3 % | 1,868 s / 1,409 s |
+| Policy, with reuse | 41.7 % / 43.3 % | 13.8 % / 10.9 % | 1,084 s / 851 s |
+
+- Reusing a still-valid suggestion gives the largest saving in calls and model time.
+- On top of reuse, the policy cuts calls by about a third, but model time by only 5 % (OASST2) and 14 % (AESLC), and shows 24–31 % fewer correct suggestions. Most model time goes to sentence suggestions, which the position rule does not reduce.
+- Limits: typing without typos or accepted suggestions, no staleness, one laptop.
 
 ## Gaps
 

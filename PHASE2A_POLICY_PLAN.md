@@ -25,7 +25,8 @@
 - [x] **Frozen policy module** — `src/policy.py`, `tests/test_policy.py` *(8 tests pass)*
 - [x] **Stage A8** — One run on AESLC emails with the frozen rule: `src/aeslc_prep.py`, `src/run_eval_aeslc.py`, `src/eval_frozen.py` *(120 emails, `phase1_results_aeslc.csv`; see §1.6)*
 - [x] **Phase 3a** — llama.cpp / GGUF latency and policy comparison: `src/bench_llama.py`, `src/swap_latency.py` *(Q4_K_M and Q8_0, with and without the prompt cache; frozen rule rerun with the llama.cpp times, see `PHASE3_RUNTIME.md`)*
-- [ ] **Phase 4** — minimal demo (`/suggest` endpoint and ghost text) ← **YOU ARE HERE**
+- [x] **Phase 4** — minimal demo (`/suggest` endpoint and ghost text) and replay on real key presses, see `PHASE4_DEMO.md`
+- [ ] **Report** (ACL format) ← **YOU ARE HERE**
 - [ ] **Stage A7c** — Full typing sessions with new inputs; postponed in favour of the pipeline
 - [ ] `tests/` for `typing_sim` and `policy_eval`
 

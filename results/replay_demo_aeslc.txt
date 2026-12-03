@@ -1,0 +1,19 @@
+AESLC validation: 1960 emails, 595 pass the filter, using 140
+Dataset: aeslc; 120 messages, 27626 key presses per mode; llama.cpp server http://127.0.0.1:8080
+Frozen policy: mid-word from 3 letters; sentence from 11 words
+  always: done in 1665 s
+  always_reuse: done in 988 s
+  policy_no_reuse: done in 1412 s
+  policy: done in 854 s
+
+Shares of key presses, % [95 % interval over messages]
+mode                     model calls    reused    suggestion shown     correct shown  ms per key  ms per call
+always               100.0 [100-100]       0.0               100.0         5.7 [5-6]        60.2         60.2
+always_reuse            66.8 [66-68]      33.2               100.0      15.7 [15-17]        35.7         53.5
+policy_no_reuse         61.7 [61-62]       0.0                61.7         4.3 [4-5]        51.0         82.7
+policy                  43.3 [43-44]      23.6                67.0      10.9 [10-12]        30.8         71.2
+
+correct shown = a suggestion is on screen and equals the next characters of the message.
+Each mode samples its own suggestions, so small differences in 'correct shown' are noise.
+With reuse, a matching suggestion stays on screen while it is typed out, which raises 'correct shown'.
+Saved results/replay_demo_aeslc.csv
