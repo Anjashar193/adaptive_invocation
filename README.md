@@ -47,7 +47,7 @@ The 11-word sentence threshold was chosen on chat messages. On emails it calls f
 | 1 | Is the model better than simple baselines? | Yes, at every granularity; sentence calls are the most expensive | [below](#phase-1-generation-quality) |
 | 2.0 | Which metric agrees with human judgement? | keystrokes saved for word-level, semantic similarity for sentence | [below](#phase-20-metric-validation) |
 | 2a | When should the model be called? | threshold on letters / words typed; pauses do not help | [PHASE2A_POLICY_PLAN.md](PHASE2A_POLICY_PLAN.md) |
-| 3a | How fast is it on llama.cpp? | 2–4x faster than Phase 1; policy results unchanged | [PHASE3_RUNTIME.md](PHASE3_RUNTIME.md) |
+| 3a | How fast is it on llama.cpp, and is it as good? | 2–4x faster than Phase 1; same quality on the Phase 2.0 metric; policy results unchanged | [PHASE3_RUNTIME.md](PHASE3_RUNTIME.md) |
 | 4 | What happens on every real key press? | table above | [PHASE4_DEMO.md](PHASE4_DEMO.md) |
 
 Not done: LiteRT runtime (3b), choosing which granularity to request (2b), a Next.js front end, content-based policy inputs.
@@ -89,8 +89,8 @@ src/
   policy.py                     the frozen policy
   aeslc_prep.py, run_eval_aeslc.py, eval_frozen.py
                                 second dataset and frozen-policy check
-  bench_llama.py, swap_latency.py
-                                Phase 3a: llama.cpp latency
+  bench_llama.py, swap_latency.py, quality_llama.py
+                                Phase 3a: llama.cpp latency and quality
   replay_demo.py                Phase 4: type messages key by key through the demo
 demo/                           demo server (standard library only) and page
 tests/                          unit tests
@@ -158,6 +158,7 @@ RESULTS=phase1_results_aeslc.csv uv run python -m src.eval_frozen
 # Phase 3a (needs llama-server on port 8080)
 MESSAGES=240 uv run python -m src.bench_llama Q4_K_M_all
 uv run python -m src.swap_latency Q4_K_M_all
+uv run python -m src.quality_llama Q4_K_M        # quality with the Phase 1 metric, about 45 min
 
 # Phase 4 (needs llama-server on port 8080)
 MESSAGES=240 uv run python -m src.replay_demo                  # about 1 h 45 min
@@ -172,7 +173,7 @@ AmazonQAC and Aalto are large downloads and only needed to rebuild the two small
 - Phase 2a uses 5 fixed cut points per message. Phase 4 covers every key press, but without typos, corrections, accepted suggestions or late arrivals.
 - The Phase 2a test half was looked at several times, so its numbers are exploratory. No fresh set of messages has been evaluated.
 - The targets used to judge policies (at most 50 % of the calls, at most 25 % of useful suggestions missed) are a proposal.
-- The quantized model was only checked by first-word match, not with the Phase 2.0 metric.
+- The quantized model was compared with Phase 1 on sampled suggestions, so the comparison includes sampling noise. It rules out a large quality loss, not a small one.
 - All timings come from one MacBook Air. Ratios are more reliable than absolute values.
 - The partial_word metric decision has 68 % power against an 80 % target; its `matches` labels are very unbalanced (139 / 12 / 4).
 

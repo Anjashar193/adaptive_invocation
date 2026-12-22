@@ -1,0 +1,53 @@
+Source: phase1_results_v3.csv; 240 messages, 4510 Qwen examples; server http://127.0.0.1:8080; label Q4_K_M
+  250 / 4510 examples, 152 s
+  500 / 4510 examples, 318 s
+  750 / 4510 examples, 452 s
+  1000 / 4510 examples, 603 s
+  1250 / 4510 examples, 761 s
+  1500 / 4510 examples, 908 s
+  1750 / 4510 examples, 1049 s
+  2000 / 4510 examples, 1203 s
+  2250 / 4510 examples, 1354 s
+  2500 / 4510 examples, 1509 s
+  2750 / 4510 examples, 1643 s
+  3000 / 4510 examples, 1779 s
+  3250 / 4510 examples, 1923 s
+  3500 / 4510 examples, 2056 s
+  3750 / 4510 examples, 2212 s
+  4000 / 4510 examples, 2351 s
+  4250 / 4510 examples, 2490 s
+  4500 / 4510 examples, 2648 s
+Generation done (4510 new examples in 2658 s). Scoring...
+Source: phase1_results_v3.csv; 240 messages, 4510 Qwen examples; llama.cpp Q4_K_M vs Phase 1 (PyTorch fp32)
+Both runtimes sample their own 5 candidates, so part of every difference is sampling noise.
+Differences are llama.cpp minus Phase 1, with 95 % bootstrap intervals over messages.
+
+Phase 2.0 metric of the top-1 suggestion
+granularity        n  metric                  Phase 1    llama        difference [95 % CI]
+partial_word     910  keystrokes saved          0.230    0.234     +0.004 [-0.038, +0.042]
+next_word       1200  keystrokes saved          0.915    0.849     -0.066 [-0.150, +0.020]
+phrase          1200  keystrokes saved          1.446    1.484     +0.038 [-0.104, +0.182]
+sentence        1200  semantic similarity       0.202    0.195     -0.007 [-0.017, +0.003]
+
+Usefulness 0-2 of the top-1 suggestion (Phase 1 table)
+granularity        n  metric                  Phase 1    llama        difference [95 % CI]
+partial_word     910  usefulness                0.486    0.496     +0.010 [-0.027, +0.044]
+next_word       1200  usefulness                0.723    0.725     +0.002 [-0.035, +0.040]
+phrase          1200  usefulness                0.190    0.147     -0.043 [-0.068, -0.021]
+sentence        1200  usefulness                0.168    0.148     -0.020 [-0.043, +0.003]
+
+Top-5 hit rate
+granularity        n  metric                  Phase 1    llama        difference [95 % CI]
+partial_word     910  top-5 hit                 0.141    0.154     +0.013 [-0.004, +0.031]
+next_word       1200  top-5 hit                 0.367    0.360     -0.007 [-0.027, +0.012]
+phrase          1200  top-5 hit                 0.324    0.315     -0.009 [-0.032, +0.013]
+sentence        1200  top-5 hit                 0.286    0.287     +0.002 [-0.017, +0.020]
+
+Median time to the first suggestion, ms (Phase 1 / llama.cpp)
+partial_word        98 / 61
+next_word           92 / 50
+phrase             266 / 98
+sentence           553 / 207
+
+Saved phase1_results_v3_llama_Q4_K_M_quality.csv and results/quality_llama_Q4_K_M.csv
+Next: RESULTS=phase1_results_v3_llama_Q4_K_M_quality.csv uv run python -m src.eval_frozen   (policy with llama.cpp suggestions and times)

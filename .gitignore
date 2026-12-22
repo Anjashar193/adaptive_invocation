@@ -26,3 +26,6 @@ pick_example.py
 check_predictions.py
 recompute_topk.py
 recompute_metrics.py
+
+# Resume cache of src/quality_llama.py
+quality_llama_*.jsonl
