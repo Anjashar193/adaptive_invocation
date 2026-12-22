@@ -1,186 +1,187 @@
-# Adaptive Invocation for Autocomplete Generation
+# Adaptive Invocation for Autocomplete
 
-**Question:** Can a lightweight adaptive invocation policy cut unnecessary model
-calls without losing useful suggestions?
+Can a lightweight policy decide *when* to call a language model during typing, so that fewer calls are made without losing useful suggestions?
 
-```
-Phase 1   Generation quality baseline        DONE
-Phase 2.0 Metric validation & calibration    ONGOING
-Phase 2   Invocation policy (the thesis)     NOT STARTED  <- next
-Phase 3   Production runtime validation      NOT STARTED
-Phase 4   Demo                               NOT STARTED
-```
-
----
-
-## Dataset
+This repository holds the code, data and results for that question. A small model (Qwen3-0.6B) suggests text while a user types. Calling it at every key press is expensive. We compare simple and learned rules for when to call, measure them on simulated typists, run the model on a production runtime (llama.cpp), and replay real messages key by key through a small demo.
 
 | | |
 |---|---|
-| Source | [OASST2](https://huggingface.co/datasets/OpenAssistant/oasst2), English `prompter` messages, validation split |
-| Method | Each message cut at 15/30/50/70/85% to simulate mid-typing |
-| Size | 500-800 examples per granularity, from 200 messages |
+| Model | [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B), served with llama.cpp (Q4_K_M) |
+| Data | [OASST2](https://huggingface.co/datasets/OpenAssistant/oasst2) user messages (240 evaluated), [AESLC](https://huggingface.co/datasets/Yale-LILY/aeslc) emails (120) as a second dataset |
+| Typing | pace from [AmazonQAC](https://huggingface.co/datasets/amazon/AmazonQAC), gaps between keys from the [Aalto 136M Keystrokes](https://userinterfaces.aalto.fi/136Mkeystrokes/) dataset |
+| Status | all planned phases have results; report in progress |
 
-## Phase 1 — Generation Quality Baseline- DONE
+## Main result
 
-| Granularity | Qwen usefulness (0–2) | dist 0/1/2 | Best baseline | Top-5 accuracy | Latency |
-|---|---|---|---|---|---|
-| next_word | 0.833 | 189/89/122 | 0.435 | 0.420 | 413ms |
-| partial_word | 0.628 | 140/133/28 | 0.535 | 0.046 † | 456ms |
-| phrase | 0.182 | 339/49/12 | 0.010 | 0.323 | 1,098ms |
-| sentence | 0.195 | 333/56/11 | 0.000 | 0.278 | 3,181ms |
+Replaying every key press of 240 OASST2 messages and 120 AESLC emails through the demo:
 
-Qwen beats the baseline at every granularity. Gap is largest at
-phrase/sentence (15-20x). Latency jumps sharply with granularity, which is
-the reason invocation policy matters (Phase 2): don't pay sentence-level
-cost on every keystroke.
-
----
-
-## Phase 2.0 — Metric Validation & Calibration- Ongoing
-
-### Round 1: initial calibration (300 examples, single labeler)
-
-300 examples hand-labeled (75 per granularity, deduplicated by source
-message), scored 0/1/2, and compared against the automatic scorer's
-0.75/0.4 similarity thresholds.
-
-| Granularity | Examples | Agreement | κ | κ (linear) |
-|---|---|---|---|---|
-| Partial word | 74 | 70.3% | +0.323 | +0.423 |
-| Sentence | 75 | 62.7% | +0.201 | +0.249 |
-| Phrase | 75 | 56.0% | +0.149 | +0.177 |
-| Next word | 75 | 48.0% | +0.257 | +0.352 |
-| **Overall** | **299** | **59.2%** | **+0.300** | **+0.400** |
-
-| Agreement between automatic and manual scores | Count | % |
-|---|---|---|
-| Exact match | 177 | 59.2% |
-| Off by 1 point | 109 | 36.5% |
-| Off by 2 points | 13 | 4.3% |
-
-Disagreement direction: the automatic scorer was lower than the human 106
-times, higher 16 times.
-
-This round used one labeler; no inter-annotator agreement was measured.
-
-### Round 2: control set and two-axis labeling
-
-A control set of 345 items was built (`src/control_set.py`): 120
-partial_word, 75 each of next_word/phrase/sentence. 
-
-Scoring was split into two separately-run passes:
-- `plausible` (reference hidden): scored 0/1
-- `matches` (reference shown): scored 0/1/2
-
-All 345 items were labeled by one labeler (Labeler A) on both axes, in that
-order.
-
-A second labeler (Labeler B) was assigned 100 items. A proportional sample
-(35/22/22/21) taken from within the existing 345 items, duplicated under new
-item IDs and shuffled across granularities, so the second labeler's batch
-spans all four granularities. Labeler B labeled this corrected batch on both
-axes.
-
-### Metric decision
-
-Two candidate metrics were compared: `semantic_similarity` (the original
-embedding-based metric) and `keystrokes_saved`.
-
-For each granularity, a paired bootstrap compared each metric's correlation with the `matches`-axis human scores. Decision rule, fixed before results were computed: if the resulting confidence interval excludes zero, adopt the higher-correlation metric; if it includes zero, adopt `keystrokes_saved`.
-
-| Granularity | keystrokes_saved − embeddings, 95% CI | Result | Metric adopted |
+| Mode | Model calls<br>OASST2 / AESLC | Correct suggestion on screen<br>OASST2 / AESLC | Total model time<br>OASST2 / AESLC |
 |---|---|---|---|
-| next_word | delta -0.078, [-0.250, +0.075] | CI includes 0 | keystrokes_saved |
-| partial_word | delta +0.244, [+0.047, +0.448] | CI excludes 0 | keystrokes_saved |
-| phrase | delta -0.150, [-0.426, +0.139] | CI includes 0 | keystrokes_saved |
-| sentence | delta -0.386, [-0.646, -0.122] | CI excludes 0 | semantic_similarity |
+| Call at every key press | 100 % / 100 % | 6.6 % / 5.7 % | 2133 s / 1663 s |
+| Call at every key press, reuse a still-valid suggestion | 64.3 % / 66.8 % | 18.2 % / 15.7 % | 1137 s / 986 s |
+| Policy only | 62.3 % / 61.7 % | 4.9 % / 4.3 % | 1868 s / 1409 s |
+| Policy + reuse | **41.7 % / 43.3 %** | 13.8 % / 10.9 % | **1084 s / 851 s** |
 
-The CI is the range where the true difference between the
-two metrics most likely falls. If that range crosses zero, both a real
-advantage and no advantage at all are still possible, too uncertain to
-call.
+What we found:
 
-| Granularity | Does the range cross zero? | What that means |
-|---|---|---|
-| next_word | Yes (-0.250 to +0.075) | Can't tell which metric is better |
-| partial_word | No (+0.047 to +0.448, all positive) | keystrokes is consistently ahead |
-| phrase | Yes (-0.426 to +0.139) | Can't tell which metric is better |
-| sentence | No (-0.646 to -0.122, all negative) | embeddings is consistently ahead |
+1. How much has been typed predicts whether a call pays off. Pauses in typing do not.
+2. A simple threshold works as well as a learned policy. A ceiling analysis shows that no policy using only timing and position inputs could do clearly better.
+3. Keeping a suggestion on screen while the typed text still matches it is the largest single saving.
+4. On top of reuse, the policy cuts calls by about a third, but model time by only 5 % (OASST2) and 14 % (AESLC), and shows 24–31 % fewer correct suggestions. Most model time goes to sentence suggestions, which the position rule does not reduce.
 
-Recorded in `metric_choice.json` (version 1.0, generated 2026-09-25T07:32:18Z,
-source `control_labels.csv`, MD5 `ba25ddfe1319e95f3814fbb37f41136c`,
-890 source rows).
+The frozen policy (`src/policy.py`):
 
-### Inter-annotator agreement
-
-Labeler A's and Labeler B's scores were compared on the 100 overlapping
-items, matched by `(granularity, prefix, reference)`.
-
-| Axis | Granularity | n | Exact agreement | κ |
-|---|---|---|---|---|
-| plausible | next_word | 22 | 95.5% | 0.879 |
-| plausible | partial_word | 35 | 94.3% | 0.839 |
-| plausible | phrase | 22 | 90.9% | -0.048 |
-| plausible | sentence | 21 | 95.2% | 0.644 |
-| matches | next_word | 22 | 68.2% | 0.505 |
-| matches | partial_word | 35 | 94.3% | 0.692 |
-| matches | phrase | 22 | 54.5% | 0.027 |
-| matches | sentence | 21 | 71.4% | 0.447 |
-
-> [!NOTE]
-> One thing to notice here: κ for 'plausible' phrase is -0.048.
-
-### Post-decision checks
-
-- `uv run pytest`: 36 tests passed
-- Bootstrap seed stability: verdicts identical at seed 99 and seed 12345,
-  for all four granularities
-- Power re-check (bootstrap resampling the final labeled data, 60 trials,
-  checking how often the resampled verdict matches the real verdict):
-  next_word 80.0%, partial_word 68.3%, phrase 80.0%, sentence 86.7%
-- `partial_word`'s `matches`-axis score distribution: 0 → 139, 1 → 12, 2 → 4
-  (n=155). 
-
-
-## Gaps
-
-- `partial_word`'s metric decision has below-target power (68.3% against an
-  80% target)
-- `partial_word`'s `matches`-axis score distribution is imbalanced: 0 → 139,
-  1 → 12, 2 → 4 (n=155) — very likely the direct cause of the power
-  shortfall above
-
-## Next (per PROJECT_GUIDELINE.md, 2a)
-
-## Run It
-
-Set up and reproduce Phase 1:
-```bash
-uv sync
-uv run python src/run_eval.py
-uv run python -c "from src.report import load_results, summarize; summarize(load_results('phase1_results_v2.csv'))"
+```text
+inside a word    call once the word has 3 letters   -> rest of the word
+at a word start  call                               -> next word
+                 and, from 11 words typed            -> rest of the sentence
+reuse            no call while the typed text still matches the shown suggestion
 ```
 
-Reproduce the Round 1 calibration:
+The 11-word sentence threshold was chosen on chat messages. On emails it calls far too often, so it has to be set per domain.
+
+## Project phases
+
+| Phase | Question | Outcome | Details |
+|---|---|---|---|
+| 1 | Is the model better than simple baselines? | Yes, at every granularity; sentence calls are the most expensive | [below](#phase-1-generation-quality) |
+| 2.0 | Which metric agrees with human judgement? | keystrokes saved for word-level, semantic similarity for sentence | [below](#phase-20-metric-validation) |
+| 2a | When should the model be called? | threshold on letters / words typed; pauses do not help | [PHASE2A_POLICY_PLAN.md](PHASE2A_POLICY_PLAN.md) |
+| 3a | How fast is it on llama.cpp, and is it as good? | 2–4x faster than Phase 1; same quality on the Phase 2.0 metric; policy results unchanged | [PHASE3_RUNTIME.md](PHASE3_RUNTIME.md) |
+| 4 | What happens on every real key press? | table above | [PHASE4_DEMO.md](PHASE4_DEMO.md) |
+
+Not done: LiteRT runtime (3b), choosing which granularity to request (2b), a Next.js front end, content-based policy inputs.
+
+## Getting started
+
+Requirements: Python 3.12+, [uv](https://docs.astral.sh/uv/), and for Phases 3–4 [llama.cpp](https://github.com/ggml-org/llama.cpp) (`brew install llama.cpp` on macOS) with the Qwen3-0.6B Q4_K_M GGUF file.
+
 ```bash
-uv run python compare_label.py
+git clone https://github.com/Anjashar193/adaptive_invocation.git
+cd adaptive_invocation
+uv sync
 uv run pytest
 ```
 
-Build the control set and reproduce the Round 2 metric decision:
+### Run the demo
+
 ```bash
-uv run python -m src.control_set        # writes control_set.csv (345 items)
-uv run python hand_label.py             # labeling instructions
-uv run python -m src.decide_metric      # writes metric_choice.json
-uv run python -m src.inter_annotator    # inter-annotator agreement, matched pairs
-uv run python -m src.power_recheck      # post-labeling power check
+# terminal 1: the model
+llama-server -m Qwen_Qwen3-0.6B-Q4_K_M.gguf --port 8080 -c 2048
+
+# terminal 2: the demo, then open http://127.0.0.1:8000
+uv run python -m demo.server
 ```
 
----
+Type in the text box. The grey text is the suggestion and Tab accepts it. The counters show how many key presses led to a model call, and the mode menu switches between the four modes in the table above.
+
+## Repository layout
+
+```text
+src/
+  run_eval.py, run_eval_v3.py   Phase 1: model and baselines at 5 cut points per message
+  baselines.py, metrics.py      baselines (frequency, n-gram, random) and scoring
+  control_set.py, decide_metric.py, inter_annotator.py, power_recheck.py
+                                Phase 2.0: labelled control set and metric decision
+  typing_sim.py, gap_shape.py   simulated typists (AmazonQAC pace, Aalto gaps)
+  policy_eval_v3.py             Phase 2a: timing rules
+  learned_policy.py, ceiling.py Phase 2a: position rules, learned policy, ceiling analysis
+  policy.py                     the frozen policy
+  aeslc_prep.py, run_eval_aeslc.py, eval_frozen.py
+                                second dataset and frozen-policy check
+  bench_llama.py, swap_latency.py, quality_llama.py
+                                Phase 3a: llama.cpp latency and quality
+  replay_demo.py                Phase 4: type messages key by key through the demo
+demo/                           demo server (standard library only) and page
+tests/                          unit tests
+results/                        saved outputs of every run (.txt tables, .csv data)
+PROJECT_GUIDELINE.md            the original project plan
+```
+
+## Phase 1: generation quality
+
+Each OASST2 message is cut at 15/30/50/70/85 % of its length to imitate a user in mid-typing. Qwen and three baselines suggest four kinds of continuation: the rest of the word (partial_word), the next word, the next five words (phrase), and the rest of the sentence.
+
+| Granularity | Qwen usefulness (0–2) | Best baseline | Top-5 accuracy | Latency (5 candidates) |
+|---|---|---|---|---|
+| next_word | 0.833 | 0.435 | 0.420 | 413 ms |
+| partial_word | 0.628 | 0.535 | 0.046 | 456 ms |
+| phrase | 0.182 | 0.010 | 0.323 | 1098 ms |
+| sentence | 0.195 | 0.000 | 0.278 | 3181 ms |
+
+Qwen beats the baselines at every granularity, most clearly for phrase and sentence. Latency grows sharply with the length of the suggestion, which is why the invocation policy matters.
+
+## Phase 2.0: metric validation
+
+Round 1 compared 300 hand-labelled examples with the automatic scorer: 59 % exact agreement, and the scorer was usually harsher than the human.
+
+Round 2 built a control set of 345 items (120 partial_word, 75 each for the others), labelled on two questions: is the suggestion plausible (reference hidden), and does it match the reference (reference shown). A second labeller labelled 100 of the items. Each labelled item is counted once.
+
+For each granularity, a paired bootstrap compared how well each metric correlates with the human `matches` scores. The rule was fixed beforehand: if the 95 % interval excludes zero, take the better metric, otherwise take `keystrokes_saved`.
+
+| Granularity | Result | Metric used |
+|---|---|---|
+| partial_word | keystrokes_saved clearly better | keystrokes_saved |
+| next_word | no clear difference | keystrokes_saved |
+| phrase | no clear difference | keystrokes_saved |
+| sentence | semantic_similarity clearly better | semantic_similarity |
+
+The decision is stored in `metric_choice.json`. Agreement between the two labellers:
+
+| Axis | next_word | partial_word | phrase | sentence |
+|---|---|---|---|---|
+| plausible, exact agreement / κ | 95.5 % / 0.88 | 94.3 % / 0.84 | 90.9 % / −0.05 | 95.2 % / 0.64 |
+| matches, exact agreement / κ | 68.2 % / 0.51 | 94.3 % / 0.69 | 54.5 % / 0.03 | 71.4 % / 0.45 |
+
+The negative κ for plausible phrase comes with 91 % exact agreement and was judged not to be a problem.
+
+## Reproducing the results
+
+Each command writes its table to `results/`. Runs that need the model server say so.
+
+```bash
+# Phase 1
+uv run python -m src.run_eval_v3                 # 240 messages, about 2.5 h
+
+# Phase 2.0
+uv run python -m src.control_set
+uv run python -m src.decide_metric               # writes metric_choice.json
+uv run python -m src.inter_annotator
+
+# Phase 2a
+uv run python -m src.policy_eval_v3 aalto        # timing rules
+uv run python -m src.learned_policy              # position rules and learned policy, about 30 min
+uv run python -m src.ceiling                     # ceiling analysis
+RESULTS=phase1_results_v3.csv    uv run python -m src.eval_frozen
+RESULTS=phase1_results_aeslc.csv uv run python -m src.eval_frozen
+
+# Phase 3a (needs llama-server on port 8080)
+MESSAGES=240 uv run python -m src.bench_llama Q4_K_M_all
+uv run python -m src.swap_latency Q4_K_M_all
+uv run python -m src.quality_llama Q4_K_M        # quality with the Phase 1 metric, about 45 min
+
+# Phase 4 (needs llama-server on port 8080)
+MESSAGES=240 uv run python -m src.replay_demo                  # about 1 h 45 min
+DATASET=aeslc MESSAGES=120 uv run python -m src.replay_demo    # about 1 h 20 min
+```
+
+AmazonQAC and Aalto are large downloads and only needed to rebuild the two small tables that are already committed (`amazonqac_pace_quantiles.csv`, `aalto_gap_shape.csv`).
+
+## Limitations
+
+- Typing is simulated. No real users typed, and the Aalto gaps come from copy-typing.
+- Phase 2a uses 5 fixed cut points per message. Phase 4 covers every key press, but without typos, corrections, accepted suggestions or late arrivals.
+- The Phase 2a test half was looked at several times, so its numbers are exploratory. No fresh set of messages has been evaluated.
+- The targets used to judge policies (at most 50 % of the calls, at most 25 % of useful suggestions missed) are a proposal.
+- The quantized model was compared with Phase 1 on sampled suggestions, so the comparison includes sampling noise. It rules out a large quality loss, not a small one.
+- All timings come from one MacBook Air. Ratios are more reliable than absolute values.
+- The partial_word metric decision has 68 % power against an 80 % target; its `matches` labels are very unbalanced (139 / 12 / 4).
 
 ## References
 
-- ChaI-TeA (2025).
-- Gmail Smart Compose (2019).
-- Sequential Decision-Making for Inline Text Autocomplete (2024).
+- Chen et al. *Gmail Smart Compose: Real-Time Assisted Writing.* KDD 2019.
+- Chitnis et al. *Sequential Decision-Making for Inline Text Autocomplete.* Findings of EMNLP 2024.
+- *ChaI-TeA: A Benchmark for Evaluating Autocompletion of Interactions with LLM-based Chatbots.* 2025.
+- Köpf et al. *OpenAssistant Conversations.* NeurIPS 2023 Datasets and Benchmarks.
+- Zhang and Tetreault. *This Email Could Save Your Life: Introducing the Task of Email Subject Line Generation (AESLC).* ACL 2019.
+- Dhakal et al. *Observations on Typing from 136 Million Keystrokes.* CHI 2018.
